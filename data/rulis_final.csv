@@ -1,0 +1,907 @@
+iso3,Survey,Year,Period,Start,End,Code,Indicator,Level,Unit,Country_Name,Group,Standard Deviation,Value,Period_review
+ALB,Albania - 2005,2005,2005,2005,2005,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Albania,Non small-scale food producers,,100,False
+ALB,Albania - 2005,2005,2005,2005,2005,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Albania,Urban,,11.6,False
+ALB,Albania - 2005,2005,2005,2005,2005,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Albania,Non small-scale food producers,,0,False
+ALB,Albania - 2005,2005,2005,2005,2005,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Albania,Urban,,88.400002,False
+ALB,Albania - 2005,2005,2005,2005,2005,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Albania,Non small-scale food producers,5.74,8.67,False
+ALB,Albania - 2005,2005,2005,2005,2005,24246,Low pay rate in agriculture (%),Individual level,%,Albania,Rural,,26.799999,False
+ALB,Albania - 2005,2005,2005,2005,2005,24246,Low pay rate in agriculture (%),Individual level,%,Albania,Small-scale food producers,,42,False
+ALB,Albania - 2005,2005,2005,2005,2005,24246,Low pay rate in agriculture (%),Individual level,%,Albania,Urban,,22.1,False
+ARM,Armenia - 2010,2010,2011,2011,2011,24246,Low pay rate in agriculture (%),Individual level,%,Armenia,Non small-scale food producers,,17.799999,True
+ARM,Armenia - 2010,2010,2010,2010,2010,24246,Low pay rate in agriculture (%),Individual level,%,Armenia,Rural,,7.5,False
+ARM,Armenia - 2010,2010,2010,2010,2010,24246,Low pay rate in agriculture (%),Individual level,%,Armenia,Small-scale food producers,,9.7,False
+ARM,Armenia - 2012,2012,2012,2012,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Non small-scale food producers,,100,False
+ARM,Armenia - 2012,2012,2012,2012,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Small-scale food producers,,0,False
+ARM,Armenia - 2012,2012,2012,2012,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Non small-scale food producers,,0,False
+ARM,Armenia - 2012,2012,2012,2012,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Small-scale food producers,,100,False
+ARM,Armenia - 2012,2012,2012,2012,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Armenia,Non small-scale food producers,12.25,14.78,False
+ARM,Armenia - 2012,2012,2012,2012,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Armenia,Small-scale food producers,7.06,9.18,False
+ARM,Armenia - 2012,2012,2012,2012,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Armenia,Urban,7.74,9.92,False
+ARM,Armenia - 2012,2012,2012,2012,2012,24246,Low pay rate in agriculture (%),Individual level,%,Armenia,Non small-scale food producers,,21.299999,False
+ARM,Armenia - 2012,2012,2012,2012,2012,24246,Low pay rate in agriculture (%),Individual level,%,Armenia,Small-scale food producers,,52.200001,False
+ARM,Armenia - 2013,2013,2013,2013,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Non small-scale food producers,,100,False
+ARM,Armenia - 2013,2013,2013,2013,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Small-scale food producers,,0,False
+ARM,Armenia - 2013,2013,2013,2013,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Non small-scale food producers,,0,False
+ARM,Armenia - 2013,2013,2013,2013,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Small-scale food producers,,100,False
+ARM,Armenia - 2013,2013,2013,2013,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Armenia,Non small-scale food producers,7.86,10.4,False
+ARM,Armenia - 2013,2013,2013,2013,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Armenia,Small-scale food producers,5.59,7.69,False
+ARM,Armenia - 2013,2013,2013,2013,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Armenia,Urban,6.91,8.88,False
+ARM,Armenia - 2013,2013,2013,2013,2013,24246,Low pay rate in agriculture (%),Individual level,%,Armenia,Small-scale food producers,,14.9,False
+ARM,Armenia - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Non small-scale food producers,,100,False
+ARM,Armenia - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Urban,,5,False
+ARM,Armenia - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Non small-scale food producers,,0,False
+ARM,Armenia - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Armenia,Urban,,95,False
+ARM,Armenia - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Armenia,Non small-scale food producers,9.76,11.04,False
+BEN,Benin - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Benin,Non small-scale food producers,,100,False
+BEN,Benin - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Benin,Non small-scale food producers,,0,False
+BEN,Benin - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Benin,Non small-scale food producers,9.41,2.22,False
+BEN,Benin - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Benin,Rural,3.11,1.57,False
+BEN,Benin - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Benin,Urban,7.59,2.7,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Burkina Faso,Rural,0.2,41.799999,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Burkina Faso,Small-scale food producers,0.23,43.299999,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Burkina Faso,Rural,,44,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Burkina Faso,Small-scale food producers,,0,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Burkina Faso,Rural,,56,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Burkina Faso,Small-scale food producers,,100,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Burkina Faso,Rural,1.5,0.57,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Burkina Faso,Small-scale food producers,1.3,0.46,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Burkina Faso,Urban,9.89,1.81,False
+BFA,Burkina Faso - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Burkina Faso,Non small-scale food producers,,46.700001,False
+BFA,Burkina Faso - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Burkina Faso,Rural,,47.700001,False
+BFA,Burkina Faso - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Burkina Faso,Small-scale food producers,,0,False
+BFA,Burkina Faso - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Burkina Faso,Rural,,52.299999,False
+BFA,Burkina Faso - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Burkina Faso,Small-scale food producers,,100,False
+BFA,Burkina Faso - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Burkina Faso,Rural,6.89,1.24,False
+BFA,Burkina Faso - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Burkina Faso,Small-scale food producers,5.15,1.31,False
+BFA,Burkina Faso - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Burkina Faso,Urban,68.75,5.21,False
+BGD,Bangladesh - 2010,2010,2010,2010,2010,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Bangladesh,Rural,,33.5,False
+BGD,Bangladesh - 2010,2010,2010,2010,2010,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Bangladesh,Small-scale food producers,,0,False
+BGD,Bangladesh - 2010,2010,2010,2010,2010,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Bangladesh,Rural,,66.5,False
+BGD,Bangladesh - 2010,2010,2010,2010,2010,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Bangladesh,Small-scale food producers,,100,False
+BGD,Bangladesh - 2010,2010,2010,2010,2010,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Bangladesh,Rural,7.6,3.02,False
+BGD,Bangladesh - 2010,2010,2010,2010,2010,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Bangladesh,Small-scale food producers,3.85,2.8,False
+BGD,Bangladesh - 2010,2010,2010,2010,2010,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Bangladesh,Urban,3.39,4.11,False
+BGD,Bangladesh - 2010,2010,2010,2010,2010,24246,Low pay rate in agriculture (%),Individual level,%,Bangladesh,Non small-scale food producers,,28.4,False
+BGD,Bangladesh - 2010,2010,2010,2010,2010,24246,Low pay rate in agriculture (%),Individual level,%,Bangladesh,Urban,,22,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Bulgaria,Non small-scale food producers,,100,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Bulgaria,Rural,,31,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Bulgaria,Small-scale food producers,,0,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Bulgaria,Urban,,17.6,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Bulgaria,Non small-scale food producers,,0,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Bulgaria,Rural,,69,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Bulgaria,Small-scale food producers,,100,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Bulgaria,Urban,,82.400002,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Bulgaria,Non small-scale food producers,9.49,13.91,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Bulgaria,Small-scale food producers,6,10.52,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24246,Low pay rate in agriculture (%),Individual level,%,Bulgaria,Non small-scale food producers,,12.9,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24246,Low pay rate in agriculture (%),Individual level,%,Bulgaria,Small-scale food producers,,23.1,False
+BGR,Bulgaria - 2007,2007,2007,2007,2007,24246,Low pay rate in agriculture (%),Individual level,%,Bulgaria,Urban,,26.4,False
+BOL,Bolivia (Plurinational State of) - 2008,2008,2008,2008,2008,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Bolivia (Plurinational State of),Non small-scale food producers,,100,False
+BOL,Bolivia (Plurinational State of) - 2008,2008,2008,2008,2008,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Bolivia (Plurinational State of),Non small-scale food producers,,0,False
+BOL,Bolivia (Plurinational State of) - 2008,2008,2008,2008,2008,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Bolivia (Plurinational State of),Non small-scale food producers,5.61,6.31,False
+BOL,Bolivia (Plurinational State of) - 2008,2008,2008,2008,2008,24246,Low pay rate in agriculture (%),Individual level,%,Bolivia (Plurinational State of),Urban,,22.1,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Côte d'Ivoire,Rural,,38,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Côte d'Ivoire,Small-scale food producers,,0,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Côte d'Ivoire,Rural,,62,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Côte d'Ivoire,Small-scale food producers,,100,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Côte d'Ivoire,Rural,27.07,2.4,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Côte d'Ivoire,Small-scale food producers,2.3,1.63,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Côte d'Ivoire,Urban,8.12,3.39,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24246,Low pay rate in agriculture (%),Individual level,%,Côte d'Ivoire,Non small-scale food producers,,44.900002,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24246,Low pay rate in agriculture (%),Individual level,%,Côte d'Ivoire,Rural,,39.400002,False
+CIV,Côte d'Ivoire - 2008,2008,2008,2008,2008,24246,Low pay rate in agriculture (%),Individual level,%,Côte d'Ivoire,Small-scale food producers,,46.299999,False
+CIV,Côte d'Ivoire - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Côte d'Ivoire,Rural,,40.599998,False
+CIV,Côte d'Ivoire - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Côte d'Ivoire,Small-scale food producers,,0,False
+CIV,Côte d'Ivoire - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Côte d'Ivoire,Rural,,59.400002,False
+CIV,Côte d'Ivoire - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Côte d'Ivoire,Small-scale food producers,,100,False
+CIV,Côte d'Ivoire - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Côte d'Ivoire,Rural,4.45,1.59,False
+CIV,Côte d'Ivoire - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Côte d'Ivoire,Small-scale food producers,2.78,0.97,False
+CIV,Côte d'Ivoire - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Côte d'Ivoire,Urban,7.24,3.15,False
+CMR,Cameroon - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Cameroon,Rural,,45.299999,False
+CMR,Cameroon - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Cameroon,Small-scale food producers,,0,False
+CMR,Cameroon - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Cameroon,Rural,,54.700001,False
+CMR,Cameroon - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Cameroon,Small-scale food producers,,100,False
+CMR,Cameroon - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Cameroon,Rural,2.84,2.54,False
+CMR,Cameroon - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Cameroon,Small-scale food producers,2.16,1.79,False
+CMR,Cameroon - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Cameroon,Urban,2.47,1.79,False
+CMR,Cameroon - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Cameroon,Urban,,37.900002,False
+ECU,Ecuador - 2006,2006,2006,2006,2006,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Rural,,44.599998,False
+ECU,Ecuador - 2006,2006,2006,2006,2006,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Small-scale food producers,,0,False
+ECU,Ecuador - 2006,2006,2006,2006,2006,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Rural,,55.400002,False
+ECU,Ecuador - 2006,2006,2006,2006,2006,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Small-scale food producers,,100,False
+ECU,Ecuador - 2006,2006,2006,2006,2006,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ecuador,Rural,4.91,4.76,False
+ECU,Ecuador - 2006,2006,2006,2006,2006,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ecuador,Small-scale food producers,5.29,5.55,False
+ECU,Ecuador - 2006,2006,2006,2006,2006,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ecuador,Urban,9.05,10.06,False
+ECU,Ecuador - 2006,2006,2006,2006,2006,24246,Low pay rate in agriculture (%),Individual level,%,Ecuador,Non small-scale food producers,,37.099998,False
+ECU,Ecuador - 2006,2006,2006,2006,2006,24246,Low pay rate in agriculture (%),Individual level,%,Ecuador,Urban,,18.5,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Non small-scale food producers,,100,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Rural,,38.700001,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Small-scale food producers,,0,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Urban,,45.599998,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Non small-scale food producers,,0,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Rural,,61.299999,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Small-scale food producers,,100,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ecuador,Urban,,54.400002,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ecuador,Non small-scale food producers,16.700001,13.51,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ecuador,Small-scale food producers,11.84,11.45,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Ecuador,Non small-scale food producers,,26.200001,False
+ECU,Ecuador - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Ecuador,Rural,,31.700001,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Ethiopia,Non small-scale food producers,0.21,30.700001,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Non small-scale food producers,,100,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Rural,,49.5,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Urban,,11.3,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Non small-scale food producers,,0,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Rural,,50.5,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Urban,,88.699997,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ethiopia,Non small-scale food producers,0.85,0.68,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ethiopia,Rural,1.2,0.62,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Non small-scale food producers,,32.599998,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Rural,,46,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Small-scale food producers,,51.099998,False
+ETH,Ethiopia - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Urban,,3.9,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Ethiopia,Non small-scale food producers,0.22,31.299999,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Non small-scale food producers,,100,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Rural,,48.700001,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Urban,,6.6,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Non small-scale food producers,,0,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Rural,,51.299999,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Urban,,93.400002,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ethiopia,Non small-scale food producers,1.46,0.89,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ethiopia,Rural,1.57,0.76,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Non small-scale food producers,,75.599998,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Rural,,55.700001,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Small-scale food producers,,38.900002,False
+ETH,Ethiopia - 2016,2016,2015-16,2015,2016,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Urban,,22.200001,False
+ETH,Ethiopia - 2019,2019,2018-19,2018,2019,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Ethiopia,Non small-scale food producers,0.19,27.299999,False
+ETH,Ethiopia - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Non small-scale food producers,,100,False
+ETH,Ethiopia - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ethiopia,Non small-scale food producers,,0,False
+ETH,Ethiopia - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ethiopia,Non small-scale food producers,2.27,1.2,False
+ETH,Ethiopia - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ethiopia,Urban,4.81,1.5,False
+ETH,Ethiopia - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Non small-scale food producers,,93.5,False
+ETH,Ethiopia - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Rural,,82,False
+ETH,Ethiopia - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Small-scale food producers,,65.699997,False
+ETH,Ethiopia - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,Ethiopia,Urban,,23.700001,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,49.200001,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,0,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Urban,,28.4,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,50.799999,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,100,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Urban,,71.599998,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Rural,5.72,7.15,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Small-scale food producers,4.25,5.52,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Urban,6.8,8.57,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Rural,,34,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Small-scale food producers,,34.299999,False
+GEO,Georgia - 2013,2013,2013,2013,2013,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Urban,,8.1,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,50,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,0,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Urban,,23.6,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,49.400002,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,100,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Urban,,73.5,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Rural,6.43,8.08,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Small-scale food producers,4.71,6.42,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Urban,7.52,9.8,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Rural,,37,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Small-scale food producers,,41.299999,False
+GEO,Georgia - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Urban,,43.200001,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,46.400002,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,0,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Urban,,22.799999,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,52.599998,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,100,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Urban,,74.900002,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Rural,6.46,7.99,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Small-scale food producers,4.64,6.55,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Urban,7.5,10.22,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Non small-scale food producers,,20.799999,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Rural,,36.5,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Small-scale food producers,,38.900002,False
+GEO,Georgia - 2015,2015,2015,2015,2015,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Urban,,12.9,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,45,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,0,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Urban,,21.5,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,53.900002,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,100,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Urban,,74.699997,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Rural,6.79,7.93,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Small-scale food producers,4.85,6.48,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Urban,8.24,10.51,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Rural,,35.799999,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Small-scale food producers,,32.400002,False
+GEO,Georgia - 2016,2016,2016,2016,2016,24246,Low pay rate in agriculture (%),Individual level,%,Georgia,Urban,,14.2,False
+GEO,Georgia - 2017,2017,2017,2017,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,47.299999,False
+GEO,Georgia - 2017,2017,2017,2017,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,0,False
+GEO,Georgia - 2017,2017,2017,2017,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,51.5,False
+GEO,Georgia - 2017,2017,2017,2017,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,100,False
+GEO,Georgia - 2017,2017,2017,2017,2017,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Rural,6.36,7.3,False
+GEO,Georgia - 2017,2017,2017,2017,2017,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Small-scale food producers,5.63,6.52,False
+GEO,Georgia - 2017,2017,2017,2017,2017,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Urban,7.92,10.3,False
+GEO,Georgia - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,48,False
+GEO,Georgia - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,0,False
+GEO,Georgia - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,50.900002,False
+GEO,Georgia - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,100,False
+GEO,Georgia - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Rural,6.9,7.52,False
+GEO,Georgia - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Small-scale food producers,5.41,6.7,False
+GEO,Georgia - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Urban,7.92,10.59,False
+GEO,Georgia - 2019,2019,2019,2019,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,49.700001,False
+GEO,Georgia - 2019,2019,2019,2019,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,0,False
+GEO,Georgia - 2019,2019,2019,2019,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,48.700001,False
+GEO,Georgia - 2019,2019,2019,2019,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,100,False
+GEO,Georgia - 2019,2019,2019,2019,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Rural,6.13,7.78,False
+GEO,Georgia - 2019,2019,2019,2019,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Small-scale food producers,5.26,7.24,False
+GEO,Georgia - 2019,2019,2019,2019,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Urban,7.36,10.53,False
+GEO,Georgia - 2020,2020,2020,2020,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,50,False
+GEO,Georgia - 2020,2020,2020,2020,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,0,False
+GEO,Georgia - 2020,2020,2020,2020,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,48.099998,False
+GEO,Georgia - 2020,2020,2020,2020,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,100,False
+GEO,Georgia - 2020,2020,2020,2020,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Rural,6.63,8.35,False
+GEO,Georgia - 2020,2020,2020,2020,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Small-scale food producers,5.59,7.47,False
+GEO,Georgia - 2020,2020,2020,2020,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Urban,7.78,10.1,False
+GEO,Georgia - 2021,2021,2021,2021,2021,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,46.700001,False
+GEO,Georgia - 2021,2021,2021,2021,2021,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,0,False
+GEO,Georgia - 2021,2021,2021,2021,2021,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Rural,,52.099998,False
+GEO,Georgia - 2021,2021,2021,2021,2021,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Georgia,Small-scale food producers,,100,False
+GEO,Georgia - 2021,2021,2021,2021,2021,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Rural,7.98,9.2,False
+GEO,Georgia - 2021,2021,2021,2021,2021,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Small-scale food producers,5.73,8.05,False
+GEO,Georgia - 2021,2021,2021,2021,2021,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Georgia,Urban,7.21,10.26,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Non small-scale food producers,,100,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Rural,,45.200001,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Small-scale food producers,,0,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Non small-scale food producers,,0,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Rural,,54.799999,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Small-scale food producers,,100,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ghana,Non small-scale food producers,4.29,2.97,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ghana,Rural,3.96,2.72,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ghana,Small-scale food producers,3.64,2.75,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ghana,Urban,5.49,4.9,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24246,Low pay rate in agriculture (%),Individual level,%,Ghana,Rural,,37.099998,False
+GHA,Ghana - 2013,2013,2012-13,2012,2013,24246,Low pay rate in agriculture (%),Individual level,%,Ghana,Urban,,37.900002,False
+GHA,Ghana - 2017,2017,2017,2017,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Rural,,35.5,False
+GHA,Ghana - 2017,2017,2017,2017,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Small-scale food producers,,0,False
+GHA,Ghana - 2017,2017,2017,2017,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Rural,,64.5,False
+GHA,Ghana - 2017,2017,2017,2017,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Ghana,Small-scale food producers,,100,False
+GHA,Ghana - 2017,2017,2017,2017,2017,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ghana,Rural,4.11,2.78,False
+GHA,Ghana - 2017,2017,2017,2017,2017,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ghana,Small-scale food producers,2.97,2.28,False
+GHA,Ghana - 2017,2017,2017,2017,2017,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Ghana,Urban,5.33,3.64,False
+GHA,Ghana - 2017,2017,2017,2017,2017,24246,Low pay rate in agriculture (%),Individual level,%,Ghana,Non small-scale food producers,,42.599998,False
+GHA,Ghana - 2017,2017,2017,2017,2017,24246,Low pay rate in agriculture (%),Individual level,%,Ghana,Rural,,37.200001,False
+GNB,Guinea-Bissau - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Guinea-Bissau,Rural,,39.5,False
+GNB,Guinea-Bissau - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Guinea-Bissau,Urban,,23.5,False
+GNB,Guinea-Bissau - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Guinea-Bissau,Rural,,60.5,False
+GNB,Guinea-Bissau - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Guinea-Bissau,Urban,,76.5,False
+GNB,Guinea-Bissau - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Guinea-Bissau,Rural,7.52,1.35,False
+GTM,Guatemala - 2011,2011,2011,2011,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Rural,,44.200001,False
+GTM,Guatemala - 2011,2011,2011,2011,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Small-scale food producers,,0,False
+GTM,Guatemala - 2011,2011,2011,2011,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Rural,,55.799999,False
+GTM,Guatemala - 2011,2011,2011,2011,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Small-scale food producers,,100,False
+GTM,Guatemala - 2011,2011,2011,2011,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Guatemala,Rural,4.31,4.47,False
+GTM,Guatemala - 2011,2011,2011,2011,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Guatemala,Small-scale food producers,4.05,4.25,False
+GTM,Guatemala - 2011,2011,2011,2011,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Guatemala,Urban,9.270001,9.97,False
+GTM,Guatemala - 2011,2011,2011,2011,2011,24246,Low pay rate in agriculture (%),Individual level,%,Guatemala,Non small-scale food producers,,40.5,False
+GTM,Guatemala - 2011,2011,2011,2011,2011,24246,Low pay rate in agriculture (%),Individual level,%,Guatemala,Rural,,35.900002,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Non small-scale food producers,,100,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Rural,,40.700001,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Small-scale food producers,,0,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Urban,,24.6,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Non small-scale food producers,,0,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Rural,,59.299999,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Small-scale food producers,,100,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Guatemala,Urban,,75.400002,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Guatemala,Non small-scale food producers,6.91,6.63,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Guatemala,Rural,5.32,5.89,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Guatemala,Small-scale food producers,4.43,5.04,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Guatemala,Urban,8.91,10.63,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Guatemala,Non small-scale food producers,,42.200001,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Guatemala,Rural,,29.700001,False
+GTM,Guatemala - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Guatemala,Urban,,22.200001,False
+IND,India - 2005,2005,2005,2005,2005,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,India,Non small-scale food producers,0.25,32.599998,False
+IND,India - 2005,2005,2005,2005,2005,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,India,Small-scale food producers,0.27,36.599998,False
+IND,India - 2005,2005,2005,2005,2005,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,India,Urban,0.29,27.200001,False
+IND,India - 2005,2005,2005,2005,2005,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,India,Non small-scale food producers,,100,False
+IND,India - 2005,2005,2005,2005,2005,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,India,Non small-scale food producers,,0,False
+IND,India - 2005,2005,2005,2005,2005,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,India,Non small-scale food producers,6.16,2.65,False
+IND,India - 2005,2005,2005,2005,2005,24246,Low pay rate in agriculture (%),Individual level,%,India,Small-scale food producers,,25.299999,False
+IND,India - 2012,2012,2012,2012,2012,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,India,Non small-scale food producers,0.25,34.599998,False
+IND,India - 2012,2012,2012,2012,2012,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,India,Urban,0.31,29.200001,False
+IND,India - 2012,2012,2012,2012,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,India,Non small-scale food producers,,100,False
+IND,India - 2012,2012,2012,2012,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,India,Non small-scale food producers,,0,False
+IND,India - 2012,2012,2012,2012,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,India,Non small-scale food producers,2.9,3.09,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Non small-scale food producers,,100,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Rural,,33.900002,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Small-scale food producers,,0,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Urban,,21.1,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Non small-scale food producers,,0,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Rural,,66.099998,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Small-scale food producers,,100,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Urban,,78.900002,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Iraq,Non small-scale food producers,4.96,5.86,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Iraq,Rural,5.16,5.49,False
+IRQ,Iraq - 2007,2007,2007,2007,2007,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Iraq,Small-scale food producers,4.96,5.4,False
+IRQ,Iraq - 2012,2012,2012,2012,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Rural,,40.900002,False
+IRQ,Iraq - 2012,2012,2012,2012,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Small-scale food producers,,0,False
+IRQ,Iraq - 2012,2012,2012,2012,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Urban,,32.599998,False
+IRQ,Iraq - 2012,2012,2012,2012,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Rural,,59.099998,False
+IRQ,Iraq - 2012,2012,2012,2012,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Small-scale food producers,,100,False
+IRQ,Iraq - 2012,2012,2012,2012,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Iraq,Urban,,67.400002,False
+IRQ,Iraq - 2012,2012,2012,2012,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Iraq,Small-scale food producers,5.62,6.03,False
+IRQ,Iraq - 2012,2012,2012,2012,2012,24246,Low pay rate in agriculture (%),Individual level,%,Iraq,Non small-scale food producers,,18.5,False
+IRQ,Iraq - 2012,2012,2012,2012,2012,24246,Low pay rate in agriculture (%),Individual level,%,Iraq,Rural,,42,False
+KEN,Kenya - 2005,2005,2004-05,2004,2005,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Kenya,Rural,,51.400002,False
+KEN,Kenya - 2005,2005,2004-05,2004,2005,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Kenya,Small-scale food producers,,0,False
+KEN,Kenya - 2005,2005,2004-05,2004,2005,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Kenya,Rural,,48.599998,False
+KEN,Kenya - 2005,2005,2004-05,2004,2005,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Kenya,Small-scale food producers,,100,False
+KEN,Kenya - 2005,2005,2004-05,2004,2005,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Kenya,Rural,2.39,1.38,False
+KEN,Kenya - 2005,2005,2004-05,2004,2005,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Kenya,Small-scale food producers,2.44,1.22,False
+KEN,Kenya - 2005,2005,2004-05,2004,2005,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Kenya,Urban,6.07,4.46,False
+KEN,Kenya - 2005,2005,2004-05,2004,2005,24246,Low pay rate in agriculture (%),Individual level,%,Kenya,Non small-scale food producers,,35.099998,False
+KEN,Kenya - 2005,2005,2004-05,2004,2005,24246,Low pay rate in agriculture (%),Individual level,%,Kenya,Small-scale food producers,,42.299999,False
+KGZ,Kyrgyzstan - 2013,2013,2013,2013,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Kyrgyzstan,Non small-scale food producers,,100,False
+KGZ,Kyrgyzstan - 2013,2013,2013,2013,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Kyrgyzstan,Urban,,0.4,False
+KGZ,Kyrgyzstan - 2013,2013,2013,2013,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Kyrgyzstan,Non small-scale food producers,,0,False
+KGZ,Kyrgyzstan - 2013,2013,2013,2013,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Kyrgyzstan,Urban,,99.599998,False
+KGZ,Kyrgyzstan - 2013,2013,2013,2013,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Kyrgyzstan,Non small-scale food producers,4.35,6.86,False
+KGZ,Kyrgyzstan - 2013,2013,2013,2013,2013,24246,Low pay rate in agriculture (%),Individual level,%,Kyrgyzstan,Rural,,25.1,False
+KGZ,Kyrgyzstan - 2013,2013,2013,2013,2013,24246,Low pay rate in agriculture (%),Individual level,%,Kyrgyzstan,Small-scale food producers,,33.299999,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Cambodia,Non small-scale food producers,,100,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Cambodia,Rural,,63.400002,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Cambodia,Small-scale food producers,,0,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Cambodia,Non small-scale food producers,,0,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Cambodia,Rural,,36.599998,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Cambodia,Small-scale food producers,,100,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Cambodia,Non small-scale food producers,4.35,3.57,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Cambodia,Rural,3.96,2.93,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Cambodia,Small-scale food producers,3.71,2.57,False
+KHM,Cambodia - 2009,2009,2009,2009,2009,24246,Low pay rate in agriculture (%),Individual level,%,Cambodia,Urban,,35.200001,False
+MEX,Mexico - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Urban,,14,False
+MEX,Mexico - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Urban,,86,False
+MEX,Mexico - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Rural,5.83,4.96,False
+MEX,Mexico - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Mexico,Non small-scale food producers,,39.299999,False
+MEX,Mexico - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Mexico,Small-scale food producers,,61.799999,False
+MEX,Mexico - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Mexico,Urban,,29.5,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Non small-scale food producers,,100,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Rural,,11.8,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Small-scale food producers,,0,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Non small-scale food producers,,0,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Rural,,88.199997,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Small-scale food producers,,100,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Non small-scale food producers,10.48,7.66,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Small-scale food producers,7.96,3.94,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Urban,13.48,10.39,False
+MEX,Mexico - 2016,2016,2016,2016,2016,24246,Low pay rate in agriculture (%),Individual level,%,Mexico,Rural,,46.799999,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Non small-scale food producers,,100,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Rural,,14.1,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Small-scale food producers,,0,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Non small-scale food producers,,0,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Rural,,85.900002,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Small-scale food producers,,100,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Non small-scale food producers,14.67,6.72,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Small-scale food producers,6.52,4.01,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Urban,11.2,10.75,False
+MEX,Mexico - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Mexico,Rural,,44,False
+MEX,Mexico - 2020,2020,2020,2020,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Rural,,12.6,False
+MEX,Mexico - 2020,2020,2020,2020,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Rural,,87.400002,False
+MEX,Mexico - 2020,2020,2020,2020,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Rural,10.23,5.75,False
+MEX,Mexico - 2020,2020,2020,2020,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Urban,12.38,10.27,False
+MEX,Mexico - 2020,2020,2020,2020,2020,24246,Low pay rate in agriculture (%),Individual level,%,Mexico,Small-scale food producers,,62.299999,False
+MEX,Mexico - 2020,2020,2020,2020,2020,24246,Low pay rate in agriculture (%),Individual level,%,Mexico,Urban,,34.099998,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Non small-scale food producers,,100,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Rural,,11.8,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Small-scale food producers,,0,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Non small-scale food producers,,0,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Rural,,88.199997,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mexico,Small-scale food producers,,100,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Non small-scale food producers,15.97,10.74,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Rural,11.22,7.12,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Small-scale food producers,7.73,5.36,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mexico,Urban,14.09,12.65,False
+MEX,Mexico - 2022,2022,2022,2022,2022,24246,Low pay rate in agriculture (%),Individual level,%,Mexico,Urban,,31.4,False
+MLI,Mali - 2014,2014,2014,2014,2014,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Mali,Non small-scale food producers,0.2,27.299999,False
+MLI,Mali - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mali,Non small-scale food producers,,100,False
+MLI,Mali - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mali,Non small-scale food producers,,0,False
+MLI,Mali - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mali,Non small-scale food producers,1.24,0.85,False
+MLI,Mali - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Mali,Non small-scale food producers,,57,False
+MLI,Mali - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Mali,Rural,,43.799999,False
+MLI,Mali - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Mali,Small-scale food producers,,27.1,False
+MLI,Mali - 2017,2017,2017,2017,2017,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Mali,Non small-scale food producers,0.14,28.200001,False
+MLI,Mali - 2017,2017,2017,2017,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mali,Non small-scale food producers,,100,False
+MLI,Mali - 2017,2017,2017,2017,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mali,Non small-scale food producers,,0,False
+MLI,Mali - 2017,2017,2017,2017,2017,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mali,Non small-scale food producers,2.01,1.29,False
+MLI,Mali - 2017,2017,2017,2017,2017,24246,Low pay rate in agriculture (%),Individual level,%,Mali,Non small-scale food producers,,30.1,False
+MLI,Mali - 2017,2017,2017,2017,2017,24246,Low pay rate in agriculture (%),Individual level,%,Mali,Small-scale food producers,,29.200001,False
+MLI,Mali - 2017,2017,2017,2017,2017,24246,Low pay rate in agriculture (%),Individual level,%,Mali,Urban,,27.799999,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Rural,,45,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Small-scale food producers,,0,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Rural,,55,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Small-scale food producers,,100,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mongolia,Rural,6.62,9.6,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mongolia,Small-scale food producers,5.96,9.06,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mongolia,Urban,7.3,11.55,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Mongolia,Non small-scale food producers,,72.599998,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Mongolia,Rural,,59.599998,False
+MNG,Mongolia - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Mongolia,Urban,,14.4,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Rural,,37.799999,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Small-scale food producers,,0,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Rural,,62.200001,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Small-scale food producers,,100,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mongolia,Rural,5.83,8.42,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mongolia,Small-scale food producers,5.27,7.79,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mongolia,Urban,6.13,9.75,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Mongolia,Non small-scale food producers,,72.300003,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Mongolia,Rural,,47.099998,False
+MNG,Mongolia - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Mongolia,Urban,,18.1,False
+MNG,Mongolia - 2019,2019,2019,2019,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Rural,,33.799999,False
+MNG,Mongolia - 2019,2019,2019,2019,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Urban,,18.200001,False
+MNG,Mongolia - 2019,2019,2019,2019,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Rural,,66.199997,False
+MNG,Mongolia - 2019,2019,2019,2019,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mongolia,Urban,,81.800003,False
+MNG,Mongolia - 2019,2019,2019,2019,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mongolia,Rural,12.61,10.28,False
+MNG,Mongolia - 2019,2019,2019,2019,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mongolia,Urban,7.76,10.63,False
+MNG,Mongolia - 2019,2019,2019,2019,2019,24246,Low pay rate in agriculture (%),Individual level,%,Mongolia,Non small-scale food producers,,48.200001,False
+MNG,Mongolia - 2019,2019,2019,2019,2019,24246,Low pay rate in agriculture (%),Individual level,%,Mongolia,Rural,,54.400002,False
+MNG,Mongolia - 2019,2019,2019,2019,2019,24246,Low pay rate in agriculture (%),Individual level,%,Mongolia,Urban,,18.299999,False
+MOZ,Mozambique - 2009,2009,2008-09,2008,2009,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mozambique,Rural,,56.799999,False
+MOZ,Mozambique - 2009,2009,2008-09,2008,2009,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Mozambique,Small-scale food producers,,0,False
+MOZ,Mozambique - 2009,2009,2008-09,2008,2009,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mozambique,Rural,,43.200001,False
+MOZ,Mozambique - 2009,2009,2008-09,2008,2009,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Mozambique,Small-scale food producers,,100,False
+MOZ,Mozambique - 2009,2009,2008-09,2008,2009,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mozambique,Rural,0.7,0.38,False
+MOZ,Mozambique - 2009,2009,2008-09,2008,2009,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mozambique,Small-scale food producers,0.98,0.51,False
+MOZ,Mozambique - 2009,2009,2008-09,2008,2009,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Mozambique,Urban,1.68,1.09,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Non small-scale food producers,,100,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Rural,,36.400002,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Small-scale food producers,,0,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,19.9,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Non small-scale food producers,,0,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Rural,,63.599998,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Small-scale food producers,,100,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,80.099998,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Non small-scale food producers,0.43,0.18,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Rural,0.43,0.19,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Small-scale food producers,0.45,0.22,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Rural,,37,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Small-scale food producers,,34.400002,False
+MWI,Malawi - 2004,2004,2004,2004,2004,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Urban,,11.5,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Non small-scale food producers,0.22,48.400002,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Rural,0.24,51.400002,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Small-scale food producers,0.27,54.200001,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Urban,0.3,51.5,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Non small-scale food producers,,100,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Rural,,49.5,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Small-scale food producers,,0,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,32.799999,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Non small-scale food producers,,0,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Rural,,50.5,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Small-scale food producers,,100,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,67.199997,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Non small-scale food producers,0.55,0.43,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Rural,0.62,0.4,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Small-scale food producers,0.68,0.41,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Rural,,36.200001,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Small-scale food producers,,34.900002,False
+MWI,Malawi - 2010,2010,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Urban,,18.5,False
+MWI,Malawi - 2013,2013,2013,2013,2013,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Urban,0.29,53.700001,False
+MWI,Malawi - 2013,2013,2013,2013,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,28.200001,False
+MWI,Malawi - 2013,2013,2013,2013,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,71.800003,False
+MWI,Malawi - 2013,2013,2013,2013,2013,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Non small-scale food producers,,35.900002,False
+MWI,Malawi - 2013,2013,2013,2013,2013,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Urban,,22.6,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Non small-scale food producers,0.23,51.799999,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Rural,0.25,54,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Small-scale food producers,0.27,56.299999,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Urban,0.28,54.099998,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Non small-scale food producers,,100,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Rural,,48.900002,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Small-scale food producers,,0,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,48.400002,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Non small-scale food producers,,0,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Rural,,51.099998,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Small-scale food producers,,100,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,51.599998,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Non small-scale food producers,0.61,0.46,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Small-scale food producers,0.66,0.38,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Non small-scale food producers,,39.700001,False
+MWI,Malawi - 2017,2017,2016-17,2016,2017,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Small-scale food producers,,34.599998,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Rural,0.33,44,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Small-scale food producers,0.35,47,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Malawi,Urban,0.39,52.299999,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Rural,,46.299999,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Small-scale food producers,,0,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,23.700001,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Rural,,53.700001,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Small-scale food producers,,100,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Malawi,Urban,,76.300003,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Rural,0.98,0.44,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Malawi,Small-scale food producers,1.12,0.44,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Non small-scale food producers,,41.400002,False
+MWI,Malawi - 2020,2020,2019-2020,2019,2020,24246,Low pay rate in agriculture (%),Individual level,%,Malawi,Small-scale food producers,,35.900002,False
+NER,Niger - 2011,2011,2011,2011,2011,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Niger,Non small-scale food producers,0.2,14.4,False
+NER,Niger - 2011,2011,2011,2011,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Non small-scale food producers,,100,False
+NER,Niger - 2011,2011,2011,2011,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Urban,,6,False
+NER,Niger - 2011,2011,2011,2011,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Non small-scale food producers,,0,False
+NER,Niger - 2011,2011,2011,2011,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Urban,,94,False
+NER,Niger - 2011,2011,2011,2011,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Niger,Non small-scale food producers,0.59,0.42,False
+NER,Niger - 2011,2011,2011,2011,2011,24246,Low pay rate in agriculture (%),Individual level,%,Niger,Non small-scale food producers,,34.099998,False
+NER,Niger - 2011,2011,2011,2011,2011,24246,Low pay rate in agriculture (%),Individual level,%,Niger,Small-scale food producers,,32.599998,False
+NER,Niger - 2014,2014,2014,2014,2014,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Niger,Non small-scale food producers,0.21,14.8,False
+NER,Niger - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Non small-scale food producers,,100,False
+NER,Niger - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Urban,,11.7,False
+NER,Niger - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Non small-scale food producers,,0,False
+NER,Niger - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Urban,,88.300003,False
+NER,Niger - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Niger,Non small-scale food producers,0.52,0.4,False
+NER,Niger - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Niger,Rural,,47.799999,False
+NER,Niger - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Niger,Small-scale food producers,,59.400002,False
+NER,Niger - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Niger,Urban,,56.200001,False
+NER,Niger - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Non small-scale food producers,,100,False
+NER,Niger - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Rural,,37,False
+NER,Niger - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Non small-scale food producers,,0,False
+NER,Niger - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Niger,Rural,,63,False
+NER,Niger - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Niger,Non small-scale food producers,1.13,0.79,False
+NER,Niger - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Niger,Rural,1.07,0.66,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Nigeria,Non small-scale food producers,0.27,20.299999,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Nigeria,Urban,0.37,32.200001,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Non small-scale food producers,,100,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Urban,,35,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Non small-scale food producers,,0,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Urban,,65,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Nigeria,Non small-scale food producers,2.53,2.22,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Nigeria,Rural,3.02,1.98,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24246,Low pay rate in agriculture (%),Individual level,%,Nigeria,Non small-scale food producers,,24.700001,False
+NGA,Nigeria - 2013,2013,2012-13,2012,2013,24246,Low pay rate in agriculture (%),Individual level,%,Nigeria,Urban,,15.6,False
+NGA,Nigeria - 2016,2016,2016,2016,2016,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Nigeria,Non small-scale food producers,0.26,18.200001,False
+NGA,Nigeria - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Non small-scale food producers,,100,False
+NGA,Nigeria - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Urban,,21.4,False
+NGA,Nigeria - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Non small-scale food producers,,0,False
+NGA,Nigeria - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Urban,,78.599998,False
+NGA,Nigeria - 2016,2016,2016,2016,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Nigeria,Non small-scale food producers,1.87,1.08,False
+NGA,Nigeria - 2016,2016,2016,2016,2016,24246,Low pay rate in agriculture (%),Individual level,%,Nigeria,Rural,,41.900002,False
+NGA,Nigeria - 2016,2016,2016,2016,2016,24246,Low pay rate in agriculture (%),Individual level,%,Nigeria,Small-scale food producers,,37.400002,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Nigeria,Non small-scale food producers,0.26,18.5,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,Nigeria,Urban,0.32,28.1,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Non small-scale food producers,,100,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Urban,,25.5,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Non small-scale food producers,,0,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Nigeria,Urban,,74.5,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Nigeria,Non small-scale food producers,1.86,1.03,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Nigeria,Rural,1.6,0.83,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24246,Low pay rate in agriculture (%),Individual level,%,Nigeria,Non small-scale food producers,,39.099998,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24246,Low pay rate in agriculture (%),Individual level,%,Nigeria,Rural,,26.4,False
+NGA,Nigeria - 2019,2019,2019,2019,2019,24246,Low pay rate in agriculture (%),Individual level,%,Nigeria,Small-scale food producers,,26,False
+NIC,Nicaragua - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Nicaragua,Small-scale food producers,,0,False
+NIC,Nicaragua - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Nicaragua,Small-scale food producers,,100,False
+NIC,Nicaragua - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Nicaragua,Small-scale food producers,6.51,6.01,False
+NIC,Nicaragua - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Nicaragua,Urban,9.68,8.54,False
+NIC,Nicaragua - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Nicaragua,Non small-scale food producers,,17.299999,False
+NIC,Nicaragua - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Nicaragua,Rural,,34,False
+NIC,Nicaragua - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Nicaragua,Small-scale food producers,,40.900002,False
+NIC,Nicaragua - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Nicaragua,Urban,,36.099998,False
+NPL,Nepal - 2011,2011,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Nepal,Rural,,53.799999,False
+NPL,Nepal - 2011,2011,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Nepal,Urban,,11,False
+NPL,Nepal - 2011,2011,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Nepal,Rural,,46.200001,False
+NPL,Nepal - 2011,2011,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Nepal,Urban,,89,False
+NPL,Nepal - 2011,2011,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Nepal,Rural,3.03,3.19,False
+NPL,Nepal - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Nepal,Non small-scale food producers,,39.299999,False
+NPL,Nepal - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Nepal,Small-scale food producers,,28.1,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,34.900002,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,0,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Urban,,16.4,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,65.099998,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,100,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Urban,,83.599998,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Rural,6.37,4.28,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Small-scale food producers,4.19,4.59,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Urban,8.72,3.84,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Pakistan,Non small-scale food producers,,52.099998,False
+PAK,Pakistan - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Pakistan,Small-scale food producers,,47.400002,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,34.599998,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,0,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Urban,,24.5,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,65.400002,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,100,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Urban,,75.5,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Rural,5.64,4.57,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Small-scale food producers,4.91,4.91,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Urban,8.67,4.22,False
+PAK,Pakistan - 2012,2012,2011-12,2011,2012,24246,Low pay rate in agriculture (%),Individual level,%,Pakistan,Small-scale food producers,,48.200001,False
+PAK,Pakistan - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,37.900002,False
+PAK,Pakistan - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,0,False
+PAK,Pakistan - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Urban,,31.700001,False
+PAK,Pakistan - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,62.099998,False
+PAK,Pakistan - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,100,False
+PAK,Pakistan - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Urban,,68.300003,False
+PAK,Pakistan - 2014,2014,2013-14,2013,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Small-scale food producers,5.46,4.9,False
+PAK,Pakistan - 2014,2014,2013-14,2013,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Urban,11.53,4.08,False
+PAK,Pakistan - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Pakistan,Rural,,44.5,False
+PAK,Pakistan - 2016,2016,2015-16,2015,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,38.900002,False
+PAK,Pakistan - 2016,2016,2015-16,2015,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,0,False
+PAK,Pakistan - 2016,2016,2015-16,2015,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,61.099998,False
+PAK,Pakistan - 2016,2016,2015-16,2015,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,100,False
+PAK,Pakistan - 2016,2016,2015-16,2015,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Rural,6.11,4.87,False
+PAK,Pakistan - 2016,2016,2015-16,2015,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Small-scale food producers,5.35,5.41,False
+PAK,Pakistan - 2016,2016,2015-16,2015,2016,24246,Low pay rate in agriculture (%),Individual level,%,Pakistan,Small-scale food producers,,46.700001,False
+PAK,Pakistan - 2016,2016,2015-16,2015,2016,24246,Low pay rate in agriculture (%),Individual level,%,Pakistan,Urban,,29.5,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,35.400002,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,0,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Urban,,31.700001,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Rural,,64.599998,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Small-scale food producers,,100,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Pakistan,Urban,,68.300003,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Small-scale food producers,5.31,4.98,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Pakistan,Urban,9.75,4.42,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,Pakistan,Non small-scale food producers,,60.299999,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,Pakistan,Rural,,40.299999,False
+PAK,Pakistan - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,Pakistan,Urban,,18.9,False
+PAN,Panama - 2008,2008,2008,2008,2008,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Panama,Non small-scale food producers,,100,False
+PAN,Panama - 2008,2008,2008,2008,2008,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Panama,Urban,,12.3,False
+PAN,Panama - 2008,2008,2008,2008,2008,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Panama,Non small-scale food producers,,0,False
+PAN,Panama - 2008,2008,2008,2008,2008,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Panama,Urban,,87.699997,False
+PAN,Panama - 2008,2008,2008,2008,2008,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Panama,Non small-scale food producers,12.49,10.07,False
+PAN,Panama - 2008,2008,2008,2008,2008,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Panama,Rural,8,6.24,False
+PAN,Panama - 2008,2008,2008,2008,2008,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Panama,Urban,13.72,15.23,False
+PAN,Panama - 2008,2008,2008,2008,2008,24246,Low pay rate in agriculture (%),Individual level,%,Panama,Non small-scale food producers,,45.599998,False
+PAN,Panama - 2008,2008,2008,2008,2008,24246,Low pay rate in agriculture (%),Individual level,%,Panama,Rural,,43.5,False
+PAN,Panama - 2008,2008,2008,2008,2008,24246,Low pay rate in agriculture (%),Individual level,%,Panama,Small-scale food producers,,47.900002,False
+PER,Peru - 2010,2010,2010,2010,2010,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,27.6,False
+PER,Peru - 2010,2010,2010,2010,2010,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,0,False
+PER,Peru - 2010,2010,2010,2010,2010,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,72.400002,False
+PER,Peru - 2010,2010,2010,2010,2010,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,100,False
+PER,Peru - 2010,2010,2010,2010,2010,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Rural,7.23,4.28,False
+PER,Peru - 2010,2010,2010,2010,2010,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Small-scale food producers,3.54,3.11,False
+PER,Peru - 2010,2010,2010,2010,2010,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,48.599998,False
+PER,Peru - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,23.799999,False
+PER,Peru - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,0,False
+PER,Peru - 2014,2014,2014,2014,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,33.900002,False
+PER,Peru - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,76.199997,False
+PER,Peru - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,100,False
+PER,Peru - 2014,2014,2014,2014,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,66.099998,False
+PER,Peru - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Rural,7.31,4.75,False
+PER,Peru - 2014,2014,2014,2014,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Small-scale food producers,3.9,3.71,False
+PER,Peru - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,52.599998,False
+PER,Peru - 2014,2014,2014,2014,2014,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Rural,,48.900002,False
+PER,Peru - 2015,2015,2015,2015,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,26.9,False
+PER,Peru - 2015,2015,2015,2015,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,0,False
+PER,Peru - 2015,2015,2015,2015,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,37.099998,False
+PER,Peru - 2015,2015,2015,2015,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,73.099998,False
+PER,Peru - 2015,2015,2015,2015,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,100,False
+PER,Peru - 2015,2015,2015,2015,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,62.900002,False
+PER,Peru - 2015,2015,2015,2015,2015,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Small-scale food producers,3.73,3.66,False
+PER,Peru - 2015,2015,2015,2015,2015,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,52,False
+PER,Peru - 2015,2015,2015,2015,2015,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Rural,,51.299999,False
+PER,Peru - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Non small-scale food producers,,100,False
+PER,Peru - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,25.1,False
+PER,Peru - 2016,2016,2016,2016,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,36.099998,False
+PER,Peru - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Non small-scale food producers,,0,False
+PER,Peru - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,74.900002,False
+PER,Peru - 2016,2016,2016,2016,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,63.900002,False
+PER,Peru - 2016,2016,2016,2016,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Non small-scale food producers,13.52,8.479999,False
+PER,Peru - 2016,2016,2016,2016,2016,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,52,False
+PER,Peru - 2016,2016,2016,2016,2016,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Rural,,51.799999,False
+PER,Peru - 2017,2017,2017,2017,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,22.1,False
+PER,Peru - 2017,2017,2017,2017,2017,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,33,False
+PER,Peru - 2017,2017,2017,2017,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,77.900002,False
+PER,Peru - 2017,2017,2017,2017,2017,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,67,False
+PER,Peru - 2017,2017,2017,2017,2017,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,48.200001,False
+PER,Peru - 2017,2017,2017,2017,2017,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Rural,,48.400002,False
+PER,Peru - 2017,2017,2017,2017,2017,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Small-scale food producers,,46.400002,False
+PER,Peru - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Non small-scale food producers,,100,False
+PER,Peru - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,20.299999,False
+PER,Peru - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Non small-scale food producers,,0,False
+PER,Peru - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,79.699997,False
+PER,Peru - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Non small-scale food producers,18.280001,10.34,False
+PER,Peru - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,45.400002,False
+PER,Peru - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Rural,,49.099998,False
+PER,Peru - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Small-scale food producers,,46,False
+PER,Peru - 2019,2019,2019,2019,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,23.700001,False
+PER,Peru - 2019,2019,2019,2019,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,36.599998,False
+PER,Peru - 2019,2019,2019,2019,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,76.300003,False
+PER,Peru - 2019,2019,2019,2019,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,63.400002,False
+PER,Peru - 2019,2019,2019,2019,2019,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,46.5,False
+PER,Peru - 2019,2019,2019,2019,2019,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Rural,,46.900002,False
+PER,Peru - 2019,2019,2019,2019,2019,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Small-scale food producers,,45.799999,False
+PER,Peru - 2020,2020,2020,2020,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,20.6,False
+PER,Peru - 2020,2020,2020,2020,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,0,False
+PER,Peru - 2020,2020,2020,2020,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,79.400002,False
+PER,Peru - 2020,2020,2020,2020,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,100,False
+PER,Peru - 2020,2020,2020,2020,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Rural,6.43,3.61,False
+PER,Peru - 2020,2020,2020,2020,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Small-scale food producers,3.91,4.08,False
+PER,Peru - 2020,2020,2020,2020,2020,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,52,False
+PER,Peru - 2020,2020,2020,2020,2020,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Rural,,47,False
+PER,Peru - 2021,2021,2021,2021,2021,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,23.4,False
+PER,Peru - 2021,2021,2021,2021,2021,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,0,False
+PER,Peru - 2021,2021,2021,2021,2021,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,36.099998,False
+PER,Peru - 2021,2021,2021,2021,2021,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,76.599998,False
+PER,Peru - 2021,2021,2021,2021,2021,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Small-scale food producers,,100,False
+PER,Peru - 2021,2021,2021,2021,2021,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,63.900002,False
+PER,Peru - 2021,2021,2021,2021,2021,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Rural,7.73,5.22,False
+PER,Peru - 2021,2021,2021,2021,2021,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Small-scale food producers,4.1,4.11,False
+PER,Peru - 2021,2021,2021,2021,2021,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,44.099998,False
+PER,Peru - 2021,2021,2021,2021,2021,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Rural,,47.599998,False
+PER,Peru - 2021,2021,2021,2021,2021,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Small-scale food producers,,45.900002,False
+PER,Peru - 2022,2022,2022,2022,2022,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,23.4,False
+PER,Peru - 2022,2022,2022,2022,2022,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,35.299999,False
+PER,Peru - 2022,2022,2022,2022,2022,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Rural,,76.599998,False
+PER,Peru - 2022,2022,2022,2022,2022,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Peru,Urban,,64.699997,False
+PER,Peru - 2022,2022,2022,2022,2022,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Peru,Rural,1099.72,40.41,False
+PER,Peru - 2022,2022,2022,2022,2022,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Non small-scale food producers,,47.200001,False
+PER,Peru - 2022,2022,2022,2022,2022,24246,Low pay rate in agriculture (%),Individual level,%,Peru,Rural,,45.900002,False
+RWA,Rwanda - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Rwanda,Non small-scale food producers,,100,False
+RWA,Rwanda - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Rwanda,Small-scale food producers,,0,False
+RWA,Rwanda - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Rwanda,Non small-scale food producers,,0,False
+RWA,Rwanda - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Rwanda,Small-scale food producers,,100,False
+RWA,Rwanda - 2014,2014,2013-14,2013,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Rwanda,Non small-scale food producers,2.63,1.62,False
+RWA,Rwanda - 2014,2014,2013-14,2013,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Rwanda,Small-scale food producers,2.35,1.14,False
+RWA,Rwanda - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Rwanda,Rural,,35.599998,False
+RWA,Rwanda - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Rwanda,Small-scale food producers,,34.200001,False
+SEN,Senegal - 2011,2011,2011,2011,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Senegal,Non small-scale food producers,,100,False
+SEN,Senegal - 2011,2011,2011,2011,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Senegal,Urban,,17.9,False
+SEN,Senegal - 2011,2011,2011,2011,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Senegal,Non small-scale food producers,,0,False
+SEN,Senegal - 2011,2011,2011,2011,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Senegal,Urban,,82.099998,False
+SEN,Senegal - 2011,2011,2011,2011,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Senegal,Non small-scale food producers,1.64,0.92,False
+SEN,Senegal - 2011,2011,2011,2011,2011,24246,Low pay rate in agriculture (%),Individual level,%,Senegal,Non small-scale food producers,,37.700001,False
+SEN,Senegal - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Senegal,Non small-scale food producers,,100,False
+SEN,Senegal - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Senegal,Urban,,16.799999,False
+SEN,Senegal - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Senegal,Non small-scale food producers,,0,False
+SEN,Senegal - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Senegal,Urban,,83.199997,False
+SEN,Senegal - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Senegal,Non small-scale food producers,3.59,1.3,False
+SEN,Senegal - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Senegal,Rural,5.83,1.11,False
+SEN,Senegal - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Senegal,Urban,15.1,3.28,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Rural,,33.799999,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Small-scale food producers,,0,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Urban,,29.4,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Rural,,66.199997,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Small-scale food producers,,100,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Urban,,70.599998,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Sierra Leone,Rural,907.67999,711.13,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Sierra Leone,Small-scale food producers,778.56,510.38,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24246,Low pay rate in agriculture (%),Individual level,%,Sierra Leone,Rural,,33.400002,False
+SLE,Sierra Leone - 2011,2011,2011,2011,2011,24246,Low pay rate in agriculture (%),Individual level,%,Sierra Leone,Small-scale food producers,,33.900002,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Non small-scale food producers,,100,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Rural,,11.5,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Small-scale food producers,,0,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Non small-scale food producers,,0,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Rural,,88.5,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Sierra Leone,Small-scale food producers,,100,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Sierra Leone,Non small-scale food producers,13479.07,3225.1101,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Sierra Leone,Rural,5055.9102,796.84003,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Sierra Leone,Small-scale food producers,10299.66,1419.92,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Sierra Leone,Urban,41313.191,5828.0898,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Sierra Leone,Rural,,42.5,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Sierra Leone,Small-scale food producers,,40.299999,False
+SLE,Sierra Leone - 2018,2018,2018,2018,2018,24246,Low pay rate in agriculture (%),Individual level,%,Sierra Leone,Urban,,0,False
+SRB,Serbia - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Serbia,Non small-scale food producers,,100,False
+SRB,Serbia - 2007,2007,2007,2007,2007,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Serbia,Urban,,28.6,False
+SRB,Serbia - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Serbia,Non small-scale food producers,,0,False
+SRB,Serbia - 2007,2007,2007,2007,2007,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Serbia,Urban,,71.400002,False
+SRB,Serbia - 2007,2007,2007,2007,2007,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Serbia,Non small-scale food producers,9.7,11.23,False
+SRB,Serbia - 2007,2007,2007,2007,2007,24246,Low pay rate in agriculture (%),Individual level,%,Serbia,Non small-scale food producers,,28,False
+SRB,Serbia - 2007,2007,2007,2007,2007,24246,Low pay rate in agriculture (%),Individual level,%,Serbia,Rural,,33.299999,False
+TGO,Togo - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Togo,Rural,,39.400002,False
+TGO,Togo - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Togo,Urban,,21.799999,False
+TGO,Togo - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Togo,Rural,,60.599998,False
+TGO,Togo - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Togo,Urban,,78.199997,False
+TGO,Togo - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Togo,Rural,8.75,0.84,False
+TLS,Timor-Leste - 2008,2008,2007-08,2007,2008,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Timor-Leste,Small-scale food producers,,0,False
+TLS,Timor-Leste - 2008,2008,2007-08,2007,2008,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Timor-Leste,Small-scale food producers,,100,False
+TLS,Timor-Leste - 2008,2008,2007-08,2007,2008,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Timor-Leste,Small-scale food producers,1.68,1.51,False
+TZA,United Republic of Tanzania - 2009,2009,2008-09,2008,2009,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,0.21,47.900002,False
+TZA,United Republic of Tanzania - 2009,2009,2008-09,2008,2009,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,,100,False
+TZA,United Republic of Tanzania - 2009,2009,2008-09,2008,2009,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,15.9,False
+TZA,United Republic of Tanzania - 2009,2009,2008-09,2008,2009,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,,0,False
+TZA,United Republic of Tanzania - 2009,2009,2008-09,2008,2009,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,81.5,False
+TZA,United Republic of Tanzania - 2009,2009,2008-09,2008,2009,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,United Republic of Tanzania,Non small-scale food producers,2.38,1.13,False
+TZA,United Republic of Tanzania - 2009,2009,2008-09,2008,2009,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Rural,,39.099998,False
+TZA,United Republic of Tanzania - 2009,2009,2008-09,2008,2009,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Small-scale food producers,,42.200001,False
+TZA,United Republic of Tanzania - 2009,2009,2008-09,2008,2009,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Urban,,37.099998,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,0.19,45.099998,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Urban,0.31,53.299999,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,,100,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,18.700001,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,,0,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,78.5,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,United Republic of Tanzania,Non small-scale food producers,1.38,1.14,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Rural,,38.599998,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Small-scale food producers,,40,False
+TZA,United Republic of Tanzania - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Urban,,29.4,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,0.22,46.299999,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Urban,0.31,54.400002,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,,100,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,19.1,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,,0,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,75.599998,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,United Republic of Tanzania,Non small-scale food producers,2.58,1.31,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,United Republic of Tanzania,Rural,2.24,1.14,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Non small-scale food producers,,45.700001,False
+TZA,United Republic of Tanzania - 2013,2013,2012-13,2012,2013,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Small-scale food producers,,35.700001,False
+TZA,United Republic of Tanzania - 2015,2015,2014-15,2014,2015,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Small-scale food producers,0.26,51.599998,False
+TZA,United Republic of Tanzania - 2015,2015,2014-15,2014,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Small-scale food producers,,0,False
+TZA,United Republic of Tanzania - 2015,2015,2014-15,2014,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,74.5,False
+TZA,United Republic of Tanzania - 2015,2015,2014-15,2014,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Small-scale food producers,,100,False
+TZA,United Republic of Tanzania - 2015,2015,2014-15,2014,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,21,False
+TZA,United Republic of Tanzania - 2015,2015,2014-15,2014,2015,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,United Republic of Tanzania,Small-scale food producers,2.08,1.2,False
+TZA,United Republic of Tanzania - 2015,2015,2014-15,2014,2015,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Non small-scale food producers,,39.5,False
+TZA,United Republic of Tanzania - 2015,2015,2014-15,2014,2015,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Small-scale food producers,,46.200001,False
+TZA,United Republic of Tanzania - 2015,2015,2014-15,2014,2015,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Urban,,12.7,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,0.29,50.900002,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Rural,0.27,52.599998,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,,100,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Rural,,68.400002,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Non small-scale food producers,,0,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Rural,,31.6,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,United Republic of Tanzania,Non small-scale food producers,3.58,1.83,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,United Republic of Tanzania,Rural,2.98,1.49,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,United Republic of Tanzania,Urban,5.53,3.68,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Non small-scale food producers,,54.400002,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Small-scale food producers,,37.200001,False
+TZA,United Republic of Tanzania - 2019,2019,2018-19,2018,2019,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Urban,,30.299999,False
+TZA,United Republic of Tanzania - 2021,2021,2020-21,2020,2021,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Small-scale food producers,0.27,50.799999,False
+TZA,United Republic of Tanzania - 2021,2021,2020-21,2020,2021,24216,"Share of female family labour input in total  family labour input for cropping activities, ages above 15 (%)",Household level,%,United Republic of Tanzania,Urban,0.34,55.200001,False
+TZA,United Republic of Tanzania - 2021,2021,2020-21,2020,2021,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,73.599998,False
+TZA,United Republic of Tanzania - 2021,2021,2020-21,2020,2021,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,United Republic of Tanzania,Urban,,22.799999,False
+TZA,United Republic of Tanzania - 2021,2021,2020-21,2020,2021,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Rural,,42.299999,False
+TZA,United Republic of Tanzania - 2021,2021,2020-21,2020,2021,24246,Low pay rate in agriculture (%),Individual level,%,United Republic of Tanzania,Urban,,24.6,False
+UGA,Uganda - 2010,2010,2009-10,2009,2010,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,100,False
+UGA,Uganda - 2010,2010,2009-10,2009,2010,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Urban,,38.299999,False
+UGA,Uganda - 2010,2010,2009-10,2009,2010,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,0,False
+UGA,Uganda - 2010,2010,2009-10,2009,2010,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Urban,,61.700001,False
+UGA,Uganda - 2010,2010,2009-10,2009,2010,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Non small-scale food producers,1.63,1.21,False
+UGA,Uganda - 2010,2010,2009-10,2009,2010,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Urban,2.81,2.02,False
+UGA,Uganda - 2010,2010,2009-10,2009,2010,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Rural,,28.1,False
+UGA,Uganda - 2010,2010,2009-10,2009,2010,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Small-scale food producers,,27.5,False
+UGA,Uganda - 2010,2010,2009-10,2009,2010,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Urban,,21,False
+UGA,Uganda - 2011,2011,2010-11,2010,2011,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,100,False
+UGA,Uganda - 2011,2011,2010-11,2010,2011,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,0,False
+UGA,Uganda - 2011,2011,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Non small-scale food producers,1.44,1.19,False
+UGA,Uganda - 2011,2011,2010-11,2010,2011,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Urban,2.8,2.25,False
+UGA,Uganda - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Non small-scale food producers,,33.200001,False
+UGA,Uganda - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Rural,,32,False
+UGA,Uganda - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Small-scale food producers,,33.400002,False
+UGA,Uganda - 2011,2011,2010-11,2010,2011,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Urban,,35.900002,False
+UGA,Uganda - 2012,2012,2011-12,2011,2012,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,100,False
+UGA,Uganda - 2012,2012,2011-12,2011,2012,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,0,False
+UGA,Uganda - 2012,2012,2011-12,2011,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Non small-scale food producers,1.16,1.02,False
+UGA,Uganda - 2012,2012,2011-12,2011,2012,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Urban,2.03,1.79,False
+UGA,Uganda - 2012,2012,2011-12,2011,2012,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Rural,,28.9,False
+UGA,Uganda - 2012,2012,2011-12,2011,2012,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Small-scale food producers,,35.400002,False
+UGA,Uganda - 2012,2012,2011-12,2011,2012,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Urban,,32.599998,False
+UGA,Uganda - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,100,False
+UGA,Uganda - 2014,2014,2013-14,2013,2014,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Urban,,36.099998,False
+UGA,Uganda - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,0,False
+UGA,Uganda - 2014,2014,2013-14,2013,2014,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Urban,,63.900002,False
+UGA,Uganda - 2014,2014,2013-14,2013,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Non small-scale food producers,2.48,1.29,False
+UGA,Uganda - 2014,2014,2013-14,2013,2014,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Urban,3.78,2.44,False
+UGA,Uganda - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Rural,,30.700001,False
+UGA,Uganda - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Small-scale food producers,,33.599998,False
+UGA,Uganda - 2014,2014,2013-14,2013,2014,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Urban,,19.799999,False
+UGA,Uganda - 2016,2016,2015-16,2015,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,100,False
+UGA,Uganda - 2016,2016,2015-16,2015,2016,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Urban,,40.099998,False
+UGA,Uganda - 2016,2016,2015-16,2015,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,0,False
+UGA,Uganda - 2016,2016,2015-16,2015,2016,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Urban,,59.900002,False
+UGA,Uganda - 2016,2016,2015-16,2015,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Non small-scale food producers,1.44,1.17,False
+UGA,Uganda - 2016,2016,2015-16,2015,2016,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Urban,2.42,2.16,False
+UGA,Uganda - 2016,2016,2015-16,2015,2016,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Rural,,30.700001,False
+UGA,Uganda - 2016,2016,2015-16,2015,2016,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Small-scale food producers,,32.200001,False
+UGA,Uganda - 2016,2016,2015-16,2015,2016,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Urban,,33.5,False
+UGA,Uganda - 2020,2020,2019-20,2019,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,100,False
+UGA,Uganda - 2020,2020,2019-20,2019,2020,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Urban,,43.099998,False
+UGA,Uganda - 2020,2020,2019-20,2019,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Non small-scale food producers,,0,False
+UGA,Uganda - 2020,2020,2019-20,2019,2020,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Uganda,Urban,,56.900002,False
+UGA,Uganda - 2020,2020,2019-20,2019,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Non small-scale food producers,2.36,1.76,False
+UGA,Uganda - 2020,2020,2019-20,2019,2020,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Uganda,Urban,4.31,3.3,False
+UGA,Uganda - 2020,2020,2019-20,2019,2020,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Non small-scale food producers,,29.1,False
+UGA,Uganda - 2020,2020,2019-20,2019,2020,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Rural,,27.5,False
+UGA,Uganda - 2020,2020,2019-20,2019,2020,24246,Low pay rate in agriculture (%),Individual level,%,Uganda,Urban,,19.799999,False
+VNM,Viet Nam - 2010,2010,2010,2010,2010,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Viet Nam,Rural,,43,False
+VNM,Viet Nam - 2010,2010,2010,2010,2010,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Viet Nam,Small-scale food producers,,0,False
+VNM,Viet Nam - 2010,2010,2010,2010,2010,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,Viet Nam,Urban,,28.4,False
+VNM,Viet Nam - 2010,2010,2010,2010,2010,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Viet Nam,Rural,,57,False
+VNM,Viet Nam - 2010,2010,2010,2010,2010,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Viet Nam,Small-scale food producers,,100,False
+VNM,Viet Nam - 2010,2010,2010,2010,2010,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,Viet Nam,Urban,,71.599998,False
+VNM,Viet Nam - 2010,2010,2010,2010,2010,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Viet Nam,Rural,5.49,7.79,False
+VNM,Viet Nam - 2010,2010,2010,2010,2010,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,Viet Nam,Small-scale food producers,4.3,6.41,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,South Africa,Rural,,28,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24233,"Non-small-scale food producers, share of total agricultural households (%)",Household level,%,South Africa,Small-scale food producers,,0,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,South Africa,Rural,,72,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24234,"Small-scale food producers, share of total agricultural households (%)",Household level,%,South Africa,Small-scale food producers,,100,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,South Africa,Rural,7.8,5.2,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,South Africa,Small-scale food producers,3.71,3.9,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24243,"Average daily income per capita, PPP (constant 2011 international USD)",Household level,Int$,South Africa,Urban,11.82,9.58,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24246,Low pay rate in agriculture (%),Individual level,%,South Africa,Non small-scale food producers,,62.400002,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24246,Low pay rate in agriculture (%),Individual level,%,South Africa,Rural,,20.6,False
+ZAF,South Africa - 2015,2015,2014-15,2014,2015,24246,Low pay rate in agriculture (%),Individual level,%,South Africa,Small-scale food producers,,23.700001,False
