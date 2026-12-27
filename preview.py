@@ -23,13 +23,14 @@ for page, titles in [
         body+='<article><h3>'+title+'</h3>'+pio.to_html(fig,full_html=False,include_plotlyjs=False,config={'responsive':True,'displaylogo':False})+'</article>'
     sections.append('<section id="s'+str(len(sections))+'"><h2>'+page+'</h2>'+body+'</section>')
 html="""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Food Security Atlas</title>
-<style>body{background:#f4f6f1;color:#143b38;font:16px/1.5 system-ui;margin:auto;max-width:1120px;padding:3vw}
-header{background:#103f3b;color:white;padding:3vw;border-radius:20px}small{color:#efcb80;letter-spacing:2px}
-h1,h2{font:normal clamp(32px,5vw,58px) Georgia;margin:12px 0}h2{font-size:34px;margin-top:30px}
-article{background:white;border:1px solid #dfe7df;border-radius:15px;margin-bottom:16px;padding:1vw 2vw}
-nav{display:flex;flex-wrap:wrap;gap:22px;padding:19px 0}a{color:#00695c;font-weight:600}p{max-width:850px}</style>
+<style>@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap');
+body{background:#FAF7E8;color:#233820;font:16px/1.5 'Bricolage Grotesque',Arial,sans-serif;margin:auto;max-width:1120px;padding:3vw}
+header{background:#DCE9AE;color:#203B1D;padding:3vw;border-radius:20px}
+h1,h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.04em;margin:12px 0}h2{font-size:34px;margin-top:30px}
+article{background:#FFFDF2;border:1px solid #D4DFB7;border-radius:15px;margin-bottom:16px;padding:1vw 2vw}
+nav{display:flex;flex-wrap:wrap;gap:22px;padding:19px 0}a{color:#365F26;font-weight:600}p{max-width:850px}</style>
 <script>"""+get_plotlyjs()+"""</script>
-<header><small>DEVELOPMENT ECONOMICS &nbsp; / &nbsp; FAO DATA</small><h1>Food Security Atlas</h1>
+<header><h1>Food Security Atlas</h1><a href="https://www.fao.org/faostat/en/#data/FS">Data source · FAOSTAT ↗</a>
 <p>Moderate or severe food insecurity · 135 economies with estimates in 2023–2025</p></header>
 <nav><a href="#s0">Overview</a><a href="#s1">Income & access</a><a href="#s2">Food prices</a><a href="#s3">Inequality</a></nav>
 <p>Selected figures from the dashboard. Hover for values, drag to zoom and double-click to reset. Open the Streamlit app for the map, filters and CSV downloads.</p>

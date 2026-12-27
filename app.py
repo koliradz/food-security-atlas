@@ -7,31 +7,54 @@ import streamlit as st
 
 st.set_page_config(page_title="Food Security Atlas", page_icon="🌾", layout="wide")
 ROOT = Path(__file__).resolve().parent
-GREEN, GOLD, RED, BLUE = "#00796C", "#D49026", "#BC4D33", "#416CA0"
-INK, GRID = "#143B38", "#E1E9E5"
+GREEN, GOLD, RED, BLUE = "#436931", "#B17A1E", "#B34E39", "#226C75"
+INK, GRID = "#233820", "#D7DFC0"
+FONT = '"Bricolage Grotesque", Arial, sans-serif'
 st.markdown("""
 <style>
-.block-container{max-width:1450px;padding-top:3.7rem;padding-bottom:3rem}
-[data-testid="stHeader"]{background:transparent}
-.hero{background:#103f3b;color:white;padding:25px 32px;border-radius:16px;
-position:relative;overflow:hidden;margin-bottom:6px}
-.hero h1{font:normal clamp(30px,4vw,51px) Georgia;letter-spacing:-1.6px;color:#fff;padding:6px 0}
-.hero small{font:bold 11px sans-serif;letter-spacing:2px;color:#efcb80}
-.hero div{color:#d7e9e2;font-size:15px;max-width:80%}
-.hero svg{position:absolute;right:0;top:0;height:100%;opacity:.48}
-[data-testid="stMetric"]{padding:14px 18px;background:white;border:1px solid #dfe7df;border-radius:12px}
-[data-testid="stMetricValue"]{font:normal 32px Georgia;color:#006c5d}
-h2,h3{letter-spacing:-.6px;color:#143B38}
-div[role="radiogroup"]{gap:12px 26px;padding:8px 0;border-bottom:1px solid #ccd9d3}
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap');
+:root{--atlas:"Bricolage Grotesque",Arial,sans-serif;--ink:#233820;--cream:#FAF7E8;--line:#D4DFB7}
+html,body,.stApp,.stApp :is(h1,h2,h3,h4,h5,p,li,a,label,small,button,input,textarea,div,table,th,td,summary),
+[role="listbox"] *,.js-plotly-plot text{font-family:var(--atlas)!important}
+.stApp,[data-testid="stAppViewContainer"]{background:var(--cream);color:var(--ink)}
+[data-testid="stHeader"]{background:#faf7e8f5}
+.block-container{max-width:1410px;padding-top:4.15rem;padding-bottom:3rem}
+.hero{background:#DCE9AE;color:#203B1D;padding:29px 36px 30px;border-radius:22px;
+position:relative;overflow:hidden;isolation:isolate;border:1px solid #CFDE9F}
+.hero:after{content:"";position:absolute;inset:0 0 0 auto;width:44%;z-index:-1;
+background:repeating-radial-gradient(ellipse at 82% 150%,transparent 0 11px,#42632655 12px 13px,transparent 14px 19px);
+mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.hero h1{font-size:clamp(34px,4.7vw,68px);font-weight:700;letter-spacing:-.055em;line-height:1.04;color:#203B1D;padding:0 0 10px}
+.hero .intro{font-size:clamp(16px,1.35vw,20px);line-height:1.35;max-width:66%;margin-bottom:20px}
+.hero a.source,.hero a.source:visited{display:inline-block;font-size:14px;font-weight:600;color:#F9F9DF;
+background:#294821;padding:7px 15px;border-radius:30px;text-decoration:none}
+.hero a.source:hover{background:#41682D;text-decoration:underline}
+[data-testid="stMetric"]{padding:16px 19px;background:#F1F4D9;border:1px solid var(--line);border-radius:16px}
+[data-testid="stMetricValue"]{font-size:clamp(28px,2.7vw,40px);font-weight:600;color:#355724;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+h2,h3{letter-spacing:-.035em;color:var(--ink);font-weight:650}
+div[role="radiogroup"]{gap:10px 24px;padding:8px 0 15px;border-bottom:1px solid #C8D6A9}
 div[role="radiogroup"] p{font-weight:600}
-@media(max-width:750px){.hero svg{display:none}.hero{padding:18px}.hero div{max-width:100%}}
+div[role="radiogroup"] label:has(input:checked) p{color:#3C611D;text-decoration:underline;text-underline-offset:5px}
+[data-baseweb="select"]>div{background-color:#E7EECF;border-radius:12px}
+[data-testid="stCaptionContainer"] p{color:#506045}
+.stApp a:not(.source){color:#365F26}
+.catalog{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#FFFDF2;margin-bottom:12px}
+.catalog section{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:13px 18px;align-items:center}
+.catalog section+section{border-top:1px solid #E1E6CA}
+.catalog section small{display:block;color:#54634A;line-height:1.4;margin-top:3px;font-size:14px}
+.catalog a{display:inline-block;font-size:14px;font-weight:600;margin-left:12px;text-underline-offset:3px}
+.catalog strong{font-weight:600}
+.catalog .tools{white-space:nowrap}
+@media(max-width:750px){.hero{padding:22px 18px}.hero:after{width:24%;opacity:.48}.hero .intro{max-width:94%}
+.catalog section{grid-template-columns:1fr;gap:6px}.catalog a{margin:0 16px 0 0}
+div[role="radiogroup"]{gap:8px 14px}[data-testid="stMetric"]{padding:10px 14px}}
 </style>
-<section class="hero"><small>DEVELOPMENT ECONOMICS &nbsp; / &nbsp; FAO DATA</small>
+<section class="hero">
 <h1>Food Security Atlas</h1>
-<div>Explore how access to food varies with income, prices and gender.</div>
-<svg viewBox="0 0 300 160" fill="none" stroke="#f2d492" aria-hidden="true">"""
-+ "".join(f'<path d="M{i} 170 Q{i+48} 65 {i+180} -10 M{i} 170 Q{i+42} 92 320 {i/2}"/>' for i in range(5,270,13))
-+ "</svg></section>",unsafe_allow_html=True)
+<div class="intro">Explore how access to food varies with income, prices and gender.</div>
+<a class="source" href="https://www.fao.org/faostat/en/#data/FS" target="_blank" rel="noopener noreferrer">Data source · FAOSTAT ↗</a>
+</section>
+""",unsafe_allow_html=True)
 
 @st.cache_data
 def read(name, stamp):
@@ -42,8 +65,8 @@ def load(name):
 
 def plot(fig,height=360,**layout):
     fig.update_layout(template="plotly_white",height=height,margin=dict(l=12,r=20,t=20,b=20),
-        font=dict(color=INK,size=13),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",
-        legend=dict(orientation="h",y=1.03,yanchor="bottom"),hoverlabel=dict(bgcolor="white"),**layout)
+        font=dict(family=FONT,color=INK,size=13),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",
+        legend=dict(orientation="h",y=1.03,yanchor="bottom"),hoverlabel=dict(bgcolor="#FFFDF2",font_family=FONT),**layout)
     fig.update_xaxes(gridcolor=GRID,automargin=True)
     fig.update_yaxes(gridcolor=GRID,automargin=True)
     st.plotly_chart(fig,use_container_width=True,theme=None,config={"displaylogo":False,"scrollZoom":False})
@@ -60,7 +83,7 @@ def table(df,title):
 
 def lines(df,x,series,unit,period=False):
     fig=go.Figure()
-    for (col,name),color in zip(series.items(),[GREEN,RED,BLUE,GOLD,"#805283"]):
+    for (col,name),color in zip(series.items(),[GREEN,RED,BLUE,GOLD,"#805678"]):
         fig.add_scatter(x=df[x],y=df[col],name=name,mode="lines+markers" if period else "lines",
                         line=dict(color=color,width=2.7),connectgaps=False,
                         hovertemplate="%{y:.2f} "+unit+"<extra>"+name+"</extra>")
@@ -125,7 +148,7 @@ if page=="Overview":
     with a:
         st.subheader("Prevalence across economies")
         fig=go.Figure(go.Choropleth(locations=obs.iso3,z=obs[key],text=obs.Country,
-            colorscale=["#E0F2E9","#91CDB6","#359887","#07675E","#053B39"],
+            colorscale=["#EFF6C9","#C0D881","#86AE50","#456F32","#183D20"],
             zmin=0,zmax=100 if key=="FIES" else 60,marker_line_width=.45,marker_line_color="white",
             colorbar=dict(title="%",len=.72,thickness=10),hovertemplate="%{text} · %{z:.1f}%<extra></extra>"))
         if len(censored):
@@ -133,9 +156,9 @@ if page=="Overview":
                 colorscale=[[0,"#EDCB82"],[1,"#EDCB82"]],showscale=False,marker_line_width=.4,
                 hovertemplate="%{text} · &lt;2.5%<extra></extra>")
         fig.update_geos(projection_type="natural earth",showframe=False,showcoastlines=False,
-                        showland=True,landcolor="#DBDFDF",bgcolor="rgba(0,0,0,0)",lataxis_range=[-58,86])
+                        showland=True,landcolor="#DED8BF",bgcolor="rgba(0,0,0,0)",lataxis_range=[-58,86])
         plot(fig)
-        st.caption("Grey indicates missing data. "+("Gold indicates less than 2.5%. " if key=="PoU" else "")+
+        st.caption("Sand indicates missing data. "+("Gold indicates less than 2.5%. " if key=="PoU" else "")+
                    "The map needs internet access for its base layer. All values are available below.")
     with b:
         st.subheader("Highest shares")
@@ -238,7 +261,7 @@ elif page=="Inequality":
     def paired_chart(data,x,y,label,left,right,unit):
         fig=go.Figure()
         for _,r in data.iterrows():
-            fig.add_shape(type="line",x0=r[x],x1=r[y],y0=r[label],y1=r[label],line=dict(color="#B6CBC5",width=3),layer="below")
+            fig.add_shape(type="line",x0=r[x],x1=r[y],y0=r[label],y1=r[label],line=dict(color="#B3C493",width=3),layer="below")
         for col,name,color in [(x,left,GREEN),(y,right,RED)]:
             fig.add_scatter(x=data[col],y=data[label],name=name,mode="markers",marker=dict(size=11,color=color),
                 hovertemplate="%{y} · %{x:.2f} "+unit+"<extra>"+name+"</extra>")
@@ -269,23 +292,72 @@ elif page=="Inequality":
         table(data,"Paired surveys")
 
 else:
+    st.subheader("Data sources")
+    st.write("Open the FAOSTAT collection or download the exact series used here. The CSV files preserve the original units, missing values and reporting thresholds. FAOSTAT may publish later revisions.")
+    raw="https://raw.githubusercontent.com/koliradz/food-security-atlas/main/"
+    portal="https://www.fao.org/faostat/en/#data/"
+    def catalog(rows):
+        html=[]
+        for title,detail,domain,path in rows:
+            collection=(f'<a href="{portal}{domain}" target="_blank" rel="noopener noreferrer">FAOSTAT ↗</a>'
+                        if domain else "")
+            html.append(f'<section><div><strong>{title}</strong><small>{detail}</small></div>'
+                        f'<div class="tools">{collection}<a aria-label="CSV for {title}" '
+                        f'href="{raw}{path}.csv" target="_blank" rel="noopener noreferrer">CSV ↓</a></div></section>')
+        st.markdown('<div class="catalog">'+''.join(html)+'</div>',unsafe_allow_html=True)
+
+    st.markdown("#### Food security and income")
+    catalog([
+        ("Undernourishment · PoU","Population share · three-year average (%)","FS","indicators/pou"),
+        ("Moderate or severe food insecurity · FIES","Total population · three-year average (%)","FS","indicators/fies"),
+        ("Food insecurity among women","Moderate or severe · adult women · three-year average (%)","FS","indicators/fies-female"),
+        ("Food insecurity among men","Moderate or severe · adult men · three-year average (%)","FS","indicators/fies-male"),
+        ("GDP per capita","Annual · constant 2021 international dollars at PPP","FS","indicators/gdp"),
+    ])
+    st.markdown("#### Consumer prices and diet costs")
+    catalog([
+        ("General consumer price index","Monthly · all items · 2015 = 100","CP","snapshot/general"),
+        ("Food price inflation","Monthly observations (%) · reference period unconfirmed","CP","snapshot/food"),
+        ("Cost of a healthy diet","Annual · PPP dollars per person per day","CAHD","indicators/diet-ppp"),
+    ])
+    st.markdown("#### Rural livelihoods · RuLIS")
+    st.caption("The dashboard compares income and low pay. The last three series are retained in the survey data for replication.")
+    catalog([
+        ("Daily income per capita","24243 · constant 2011 international dollars at PPP","RLIS","indicators/rulis-24243"),
+        ("Low pay rate in agriculture","24246 · agricultural workers (%)","RLIS","indicators/rulis-24246"),
+        ("Small-scale food producers","24234 · share of agricultural households (%)","RLIS","indicators/rulis-24234"),
+        ("Non-small-scale food producers","24233 · share of agricultural households (%)","RLIS","indicators/rulis-24233"),
+        ("Women’s share of family labour in crop production","24216 · family labour input, ages above 15 (%)","RLIS","indicators/rulis-24216"),
+    ])
+    st.subheader("Calculated indicators")
+    st.caption("Each CSV contains the results for the measures listed in its row. Percentage-point differences are labelled pp.")
+    catalog([
+        ("Gender gap and changes in food insecurity","Female minus male FIES (pp). Changes compare a three-year mean with the previous non-overlapping window.","","data/food_security"),
+        ("Matched income, diet cost and price windows","Means require three complete years. Cost and income changes are relative to the preceding window (%).","","data/food_security"),
+        ("Monthly inflation gap","Food inflation minus the 12-month percentage change in the general CPI (pp).","","data/monthly_prices"),
+        ("Annual inflation, volatility and growth","Mean of 12 paired months and sample standard deviation of food inflation (pp). GDP and diet cost growth compare consecutive years (%).","","data/country_year"),
+        ("Survey gaps","Income gap = (urban − rural) / urban × 100. Low pay gap = rural minus urban (pp).","","data/survey_pairs"),
+        ("Fitted FIES and residuals","The residual is observed minus fitted food insecurity (pp).","","data/food_security"),
+        ("Regression estimates","Sample size, intercept, slope and R² by window. The 10% income comparison equals slope × ln(1.10).","","data/regression"),
+        ("Coverage","Economies with available estimates per window. Counts and medians use equal weights.","","data/coverage"),
+    ])
+    st.markdown("[Reproduce the calculations in the analysis notebook ↗](https://github.com/koliradz/food-security-atlas/blob/main/FAO_data_cleaning_v2.ipynb)")
     st.subheader("Reading the estimates")
     st.markdown("""
 **Food insecurity (FIES)** measures the share experiencing moderate or severe difficulty accessing food. The total population and the adult gender estimates have different denominators.
 
-**Undernourishment (PoU)** estimates chronic dietary energy insufficiency. Values reported below 2.5% are kept as bounds. Grey areas have no estimate in this sample.
+**Undernourishment (PoU)** estimates chronic dietary energy insufficiency. Values reported below 2.5% are kept as bounds. Sand-coloured areas have no estimate in this sample.
 
 **Time and coverage** · Adjacent three-year windows overlap. Changes compare each window with the preceding non-overlapping window. All counts refer to economies with data. Country medians are unweighted. Mainland China and the Chinese aggregate are kept separate.
 
 **Income model** · An ordinary least squares regression is fitted separately in each period using complete observations. GDP per capita is averaged over three years in constant 2021 international dollars. The linear model can predict values outside 0–100%. The sample varies over time.
 """)
-    st.latex(r"\widehat{FIES}_i=\alpha+\beta\ln(\overline{GDPpc}_i)")
+    st.markdown("**Fitted FIES = intercept + slope × ln(mean GDP per capita)**")
     st.markdown("""
 **Prices** · General inflation compares each CPI with the same month a year earlier. The food series is supplied as percentages and assumed to be year-on-year. Verify the reference period before using the gap in published research. Annual gaps require 12 matched months. The 2026 series is partial.
 
 **Survey evidence** · RuLIS estimates come from selected surveys. Income in constant 2011 PPP dollars cannot be divided directly by current diet costs. Gender and survey gaps are descriptive, with no tests of statistical significance.
 
-**Sources** · Five supplied extracts covering [FAOSTAT](https://www.fao.org/faostat/en/) food security indicators, consumer prices, healthy diet costs and [RuLIS](https://www.fao.org/in-action/rural-livelihoods-dataset-rulis/en/). The data snapshot is fixed. This is an independent research project.
 """)
     table(load("coverage"),"Coverage counts")
     table(load("regression"),"OLS coefficients")
