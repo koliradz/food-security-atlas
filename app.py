@@ -1,0 +1,294 @@
+"""Food Security Atlas. Run with streamlit run app.py."""
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import plotly.graph_objects as go
+import streamlit as st
+
+st.set_page_config(page_title="Food Security Atlas", page_icon="🌾", layout="wide")
+ROOT = Path(__file__).resolve().parent
+GREEN, GOLD, RED, BLUE = "#00796C", "#D49026", "#BC4D33", "#416CA0"
+INK, GRID = "#143B38", "#E1E9E5"
+st.markdown("""
+<style>
+.block-container{max-width:1450px;padding-top:3.7rem;padding-bottom:3rem}
+[data-testid="stHeader"]{background:transparent}
+.hero{background:#103f3b;color:white;padding:25px 32px;border-radius:16px;
+position:relative;overflow:hidden;margin-bottom:6px}
+.hero h1{font:normal clamp(30px,4vw,51px) Georgia;letter-spacing:-1.6px;color:#fff;padding:6px 0}
+.hero small{font:bold 11px sans-serif;letter-spacing:2px;color:#efcb80}
+.hero div{color:#d7e9e2;font-size:15px;max-width:80%}
+.hero svg{position:absolute;right:0;top:0;height:100%;opacity:.48}
+[data-testid="stMetric"]{padding:14px 18px;background:white;border:1px solid #dfe7df;border-radius:12px}
+[data-testid="stMetricValue"]{font:normal 32px Georgia;color:#006c5d}
+h2,h3{letter-spacing:-.6px;color:#143B38}
+div[role="radiogroup"]{gap:12px 26px;padding:8px 0;border-bottom:1px solid #ccd9d3}
+div[role="radiogroup"] p{font-weight:600}
+@media(max-width:750px){.hero svg{display:none}.hero{padding:18px}.hero div{max-width:100%}}
+</style>
+<section class="hero"><small>DEVELOPMENT ECONOMICS &nbsp; / &nbsp; FAO DATA</small>
+<h1>Food Security Atlas</h1>
+<div>Explore how access to food varies with income, prices and gender.</div>
+<svg viewBox="0 0 300 160" fill="none" stroke="#f2d492" aria-hidden="true">"""
++ "".join(f'<path d="M{i} 170 Q{i+48} 65 {i+180} -10 M{i} 170 Q{i+42} 92 320 {i/2}"/>' for i in range(5,270,13))
++ "</svg></section>",unsafe_allow_html=True)
+
+@st.cache_data
+def read(name, stamp):
+    return pd.read_csv(ROOT / "data" / (name+".csv"))
+
+def load(name):
+    return read(name,(ROOT / "data" / (name+".csv")).stat().st_mtime_ns)
+
+def plot(fig,height=360,**layout):
+    fig.update_layout(template="plotly_white",height=height,margin=dict(l=12,r=20,t=20,b=20),
+        font=dict(color=INK,size=13),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",
+        legend=dict(orientation="h",y=1.03,yanchor="bottom"),hoverlabel=dict(bgcolor="white"),**layout)
+    fig.update_xaxes(gridcolor=GRID,automargin=True)
+    fig.update_yaxes(gridcolor=GRID,automargin=True)
+    st.plotly_chart(fig,use_container_width=True,theme=None,config={"displaylogo":False,"scrollZoom":False})
+
+def cards(*items):
+    for col,(name,value) in zip(st.columns(len(items)),items):
+        col.metric(name,value)
+
+def table(df,title):
+    with st.expander(f"{title}  ·  {len(df):,} rows"):
+        st.download_button("Download CSV",df.to_csv(index=False).encode("utf-8-sig"),
+                           title.lower().replace(" ","_")+".csv","text/csv",key=title)
+        st.dataframe(df,hide_index=True,use_container_width=True)
+
+def lines(df,x,series,unit,period=False):
+    fig=go.Figure()
+    for (col,name),color in zip(series.items(),[GREEN,RED,BLUE,GOLD,"#805283"]):
+        fig.add_scatter(x=df[x],y=df[col],name=name,mode="lines+markers" if period else "lines",
+                        line=dict(color=color,width=2.7),connectgaps=False,
+                        hovertemplate="%{y:.2f} "+unit+"<extra>"+name+"</extra>")
+    fig.update_yaxes(title=unit,zerolinecolor=INK)
+    if period:
+        fig.update_xaxes(type="category",tickangle=-30)
+    plot(fig,hovermode="x unified")
+
+def bars(df,metric,unit,n=8,both=False):
+    ordered=df.dropna(subset=[metric]).sort_values(metric)
+    if both:
+        ordered=pd.concat([ordered.head(n),ordered.tail(n)]).drop_duplicates("iso3")
+    else:
+        ordered=ordered.tail(n)
+    if ordered.empty:
+        st.info("No matched observations in this period.")
+        return
+    fig=go.Figure(go.Bar(x=ordered[metric],y=ordered.iso3,orientation="h",
+        marker_color=[RED if v>0 and both else GREEN for v in ordered[metric]],
+        customdata=ordered.Country,text=ordered[metric].map("{:.1f}".format),textposition="auto",
+        hovertemplate="%{customdata} · %{x:.1f} "+unit+"<extra></extra>"))
+    fig.update_xaxes(title=unit,zerolinecolor=INK)
+    plot(fig,365)
+
+def scatter(df,x,y,xname,yname,model=None):
+    data=df.dropna(subset=[x,y])
+    if data.empty:
+        st.info("No matched observations.")
+        return
+    fig=go.Figure()
+    if model is not None:
+        fit=data.sort_values(x)
+        fig.add_scatter(x=fit[x],y=fit.FIES_fitted,mode="lines",line=dict(color=GOLD,width=3),
+                        name="OLS fit",hoverinfo="skip")
+        fig.update_xaxes(type="log")
+    fig.add_scatter(x=data[x],y=data[y],mode="markers",text=data.Country,
+        marker=dict(color=GREEN,size=10,opacity=.78,line=dict(width=1,color="white")),
+        hovertemplate="%{text}<br>"+xname+" · %{x:,.2f}<br>"+yname+" · %{y:.1f}<extra></extra>")
+    fig.update_xaxes(title=xname)
+    fig.update_yaxes(title=yname)
+    plot(fig,showlegend=False)
+    st.caption(f"{len(data)} matched economies. Each point represents one country or territory.")
+
+sec=load("food_security")
+fies=sec.dropna(subset=["FIES"])
+periods=sorted(fies.Period.unique(),reverse=True)
+page=st.radio("Section",["Overview","Income & access","Food prices","Inequality","Methods"],
+              horizontal=True,label_visibility="collapsed")
+
+if page=="Overview":
+    left,right=st.columns([2,1])
+    metric=left.selectbox("Indicator",["Moderate or severe food insecurity (FIES)","Undernourishment (PoU)"])
+    key="FIES" if metric.startswith("Moderate") else "PoU"
+    period=right.selectbox("Three-year average",periods if key=="FIES" else sorted(sec.Period.unique(),reverse=True))
+    df=sec[sec.Period==period].copy()
+    obs=df.dropna(subset=[key])
+    censored=df[df.PoU_upper_exclusive.notna()] if key=="PoU" else df.iloc[:0]
+    count=len(obs)+len(censored)
+    cards(("Economies covered",count),("Highest reported share",f"{obs[key].max():.1f}%"),
+          ("At or above 20%",int((obs[key]>=20).sum())),("No estimate",len(df)-count))
+    a,b=st.columns([1.85,1])
+    with a:
+        st.subheader("Prevalence across economies")
+        fig=go.Figure(go.Choropleth(locations=obs.iso3,z=obs[key],text=obs.Country,
+            colorscale=["#E0F2E9","#91CDB6","#359887","#07675E","#053B39"],
+            zmin=0,zmax=100 if key=="FIES" else 60,marker_line_width=.45,marker_line_color="white",
+            colorbar=dict(title="%",len=.72,thickness=10),hovertemplate="%{text} · %{z:.1f}%<extra></extra>"))
+        if len(censored):
+            fig.add_choropleth(locations=censored.iso3,z=np.zeros(len(censored)),text=censored.Country,
+                colorscale=[[0,"#EDCB82"],[1,"#EDCB82"]],showscale=False,marker_line_width=.4,
+                hovertemplate="%{text} · &lt;2.5%<extra></extra>")
+        fig.update_geos(projection_type="natural earth",showframe=False,showcoastlines=False,
+                        showland=True,landcolor="#DBDFDF",bgcolor="rgba(0,0,0,0)",lataxis_range=[-58,86])
+        plot(fig)
+        st.caption("Grey indicates missing data. "+("Gold indicates less than 2.5%. " if key=="PoU" else "")+
+                   "The map needs internet access for its base layer. All values are available below.")
+    with b:
+        st.subheader("Highest shares")
+        bars(obs,key,"% of population")
+    st.subheader("Compare country trends")
+    options=sorted(sec.dropna(subset=[key]).Country.unique())
+    selected=st.multiselect("Select up to five economies",options,
+        default=[c for c in ["Albania","Brazil","Kenya"] if c in options],max_selections=5)
+    if selected:
+        trend=sec.pivot(index="Period",columns="Country",values=key).reindex(columns=selected)
+        if key=="FIES":
+            trend=trend.loc[sorted(periods)]
+        lines(trend.reset_index(),"Period",{c:c for c in selected},"%",True)
+        st.caption("Adjacent periods share two years. Missing or below-threshold estimates leave gaps.")
+    if key=="FIES" and df.FIES_change_3y_pp.notna().any():
+        st.subheader("Largest shifts in food insecurity")
+        end=int(df.End.iloc[0])
+        st.caption(f"{end-5}–{end-3} to {period} · Negative values indicate improvement.")
+        bars(df,"FIES_change_3y_pp","percentage points",5,True)
+    table(df if key=="FIES" else df[["Country","iso3","Period","PoU_label","PoU","PoU_upper_exclusive"]],"Country estimates")
+
+elif page=="Income & access":
+    models=load("regression").set_index("Period")
+    period=st.selectbox("Matched three-year window",sorted(models.index,reverse=True))
+    m=models.loc[period]
+    df=sec[(sec.Period==period)&sec.FIES_fitted.notna()]
+    st.caption("GDP ends in 2024. The model requires three complete years of income data.")
+    cards(("Matched economies",int(m.N)),("Model R²",f"{m.R2:.3f}"),
+          ("Slope on log GDP",f"{m.Log_GDP:.2f}"),("10% higher GDP per capita",f"{m.Log_GDP*np.log(1.1):+.2f} pp"))
+    a,b=st.columns([1.55,1])
+    with a:
+        st.subheader("Income and food insecurity")
+        scatter(df,"GDP_PPP_2021_3y","FIES","GDP per capita · 2021 PPP dollars, log scale","FIES (%)",m)
+    with b:
+        st.subheader("Largest model deviations")
+        bars(df,"FIES_residual_pp","actual minus fitted FIES · pp",5,True)
+    st.caption("Gold line shows the fitted association. Red bars indicate higher food insecurity than the model predicts. Differences do not measure policy effectiveness.")
+    country=st.selectbox("Inspect an economy",sorted(df.Country))
+    row=df[df.Country==country].iloc[0]
+    cards(("Observed FIES",f"{row.FIES:.1f}%"),("Fitted FIES",f"{row.FIES_fitted:.1f}%"),
+          ("Difference",f"{row.FIES_residual_pp:+.1f} pp"))
+    st.subheader("Undernourishment and access to food")
+    scatter(sec[sec.Period==period],"PoU","FIES","Undernourishment (%)","Food insecurity (%)")
+    st.caption("Estimates below the reporting threshold are excluded from this comparison.")
+    table(df,"Income model sample")
+
+elif page=="Food prices":
+    prices=load("monthly_prices")
+    annual=load("country_year")
+    st.subheader("When do food prices rise faster?")
+    st.caption("The supplied food inflation series is interpreted as year-on-year. Its reference period requires confirmation.")
+    countries=sorted(prices.dropna(subset=["Gap_pp"]).Country.unique())
+    a,b=st.columns([1,2])
+    country=a.selectbox("Economy",countries,index=countries.index("Brazil"))
+    months=prices[prices.Country==country].copy()
+    lo,hi=int(months.Year.min()),int(months.Year.max())
+    start,stop=b.slider("Years",lo,hi,(max(lo,2017),hi)) if hi>lo else (lo,hi)
+    months=months[months.Year.between(start,stop)].sort_values("Date")
+    paired=months.dropna(subset=["Gap_pp"])
+    if not paired.empty:
+        last=paired.iloc[-1]
+        cards(("Latest paired month",last.Date[:7]),("Food inflation",f"{last.Food_yoy_pct:.1f}%"),
+              ("General inflation",f"{last.General_yoy_pct:.1f}%"),("Difference",f"{last.Gap_pp:+.1f} pp"))
+        months["Date"]=pd.to_datetime(months.Date)
+        full=months.set_index("Date").reindex(pd.date_range(months.Date.min(),months.Date.max(),freq="MS",name="Date")).reset_index()
+        lines(full,"Date",{"Food_yoy_pct":"Food","General_yoy_pct":"All items"},"%")
+        table(months,"Monthly prices")
+    else:
+        st.info("No matched months. Expand the year range.")
+    st.subheader("Annual price pressure")
+    years=sorted(annual.dropna(subset=["Gap_pp"]).Year.unique(),reverse=True)
+    year=st.selectbox("Year with complete pairs",years)
+    cross=annual[annual.Year==year].dropna(subset=["Gap_pp"])
+    st.caption(f"{len(cross)} economies with all 12 months. Positive gaps indicate faster food inflation.")
+    bars(cross,"Gap_pp","food minus general inflation · pp",5,True)
+    table(cross,"Annual price gaps")
+    st.subheader("Cost of a healthy diet")
+    st.caption("PPP dollars per person per day. Cost alone cannot establish whether a household can afford the diet.")
+    diet=annual.dropna(subset=["CoHD"])
+    opts=sorted(diet.Country.unique())
+    names=st.multiselect("Compare diet costs",opts,list(dict.fromkeys([country if country in opts else "Brazil","Albania","India"])),max_selections=5)
+    if names:
+        pivot=diet.pivot(index="Year",columns="Country",values="CoHD")[names].reset_index()
+        lines(pivot,"Year",{x:x for x in names},"PPP $",True)
+        table(diet[diet.Country.isin(names)],"Diet costs")
+    change=sec.dropna(subset=["CoHD_3y_change_pct","FIES_change_3y_pp"])
+    window=st.selectbox("Change from the preceding three-year window",sorted(change.Period.unique(),reverse=True))
+    scatter(change[change.Period==window],"CoHD_3y_change_pct","FIES_change_3y_pp","Change in diet cost (%)","Change in FIES (pp)")
+
+elif page=="Inequality":
+    period=st.selectbox("Three-year average",periods)
+    gender=sec[sec.Period==period].dropna(subset=["Gender_gap_pp"])
+    cards(("Paired adult estimates",len(gender)),("Higher FIES among women",int((gender.Gender_gap_pp>0).sum())),
+          ("Median gap",f"{gender.Gender_gap_pp.median():+.1f} pp"))
+    st.subheader("Food insecurity among adults")
+    st.caption("The gender gap is the female share minus the male share. Estimates are descriptive.")
+    opts=sorted(gender.Country)
+    default=gender.loc[gender.Gender_gap_pp.abs().nlargest(10).index,"Country"].tolist()
+    selection=st.multiselect("Compare economies · largest absolute gaps selected initially",opts,default,max_selections=15,key=period)
+    def paired_chart(data,x,y,label,left,right,unit):
+        fig=go.Figure()
+        for _,r in data.iterrows():
+            fig.add_shape(type="line",x0=r[x],x1=r[y],y0=r[label],y1=r[label],line=dict(color="#B6CBC5",width=3),layer="below")
+        for col,name,color in [(x,left,GREEN),(y,right,RED)]:
+            fig.add_scatter(x=data[col],y=data[label],name=name,mode="markers",marker=dict(size=11,color=color),
+                hovertemplate="%{y} · %{x:.2f} "+unit+"<extra>"+name+"</extra>")
+        fig.update_xaxes(title=unit)
+        plot(fig,max(270,100+len(data)*32))
+    if selection:
+        paired_chart(gender[gender.Country.isin(selection)].sort_values("Gender_gap_pp"),
+                     "FIES_male","FIES_female","Country","Men","Women","%")
+    table(gender[["Country","iso3","Period","FIES_male","FIES_female","Gender_gap_pp"]],"Gender estimates")
+    st.subheader("Rural livelihoods")
+    st.caption("Each row compares groups in one survey period. Survey dates vary across countries. Records flagged for period review are excluded.")
+    surveys=load("survey_pairs")
+    indicators={24243:"Daily income per capita",24246:"Low pay in agriculture"}
+    code=st.selectbox("Survey indicator",list(indicators),format_func=indicators.get)
+    groups={"Residence":("Rural","Urban"),"Producer size":("Small-scale food producers","Non small-scale food producers")}
+    dim=st.radio("Comparison",list(groups),horizontal=True)
+    x,y=groups[dim]
+    data=surveys[(surveys.Code==code)&~surveys.Period_review].dropna(subset=[x,y]).copy()
+    data["Label"]=data.iso3+" · "+data.Period.astype(str)
+    data=data.sort_values("End",ascending=False)
+    if data.empty:
+        st.info("No paired estimates in this breakdown.")
+    else:
+        options=list(data.Label.unique())
+        chosen=st.multiselect("Survey periods",options,options[:10],max_selections=15,key=str(code)+dim)
+        if chosen:
+            paired_chart(data[data.Label.isin(chosen)],x,y,"Label",x,y,"2011 PPP $ per day" if code==24243 else "%")
+        table(data,"Paired surveys")
+
+else:
+    st.subheader("Reading the estimates")
+    st.markdown("""
+**Food insecurity (FIES)** measures the share experiencing moderate or severe difficulty accessing food. The total population and the adult gender estimates have different denominators.
+
+**Undernourishment (PoU)** estimates chronic dietary energy insufficiency. Values reported below 2.5% are kept as bounds. Grey areas have no estimate in this sample.
+
+**Time and coverage** · Adjacent three-year windows overlap. Changes compare each window with the preceding non-overlapping window. All counts refer to economies with data. Country medians are unweighted. Mainland China and the Chinese aggregate are kept separate.
+
+**Income model** · An ordinary least squares regression is fitted separately in each period using complete observations. GDP per capita is averaged over three years in constant 2021 international dollars. The linear model can predict values outside 0–100%. The sample varies over time.
+""")
+    st.latex(r"\widehat{FIES}_i=\alpha+\beta\ln(\overline{GDPpc}_i)")
+    st.markdown("""
+**Prices** · General inflation compares each CPI with the same month a year earlier. The food series is supplied as percentages and assumed to be year-on-year. Verify the reference period before using the gap in published research. Annual gaps require 12 matched months. The 2026 series is partial.
+
+**Survey evidence** · RuLIS estimates come from selected surveys. Income in constant 2011 PPP dollars cannot be divided directly by current diet costs. Gender and survey gaps are descriptive, with no tests of statistical significance.
+
+**Sources** · Five supplied extracts covering [FAOSTAT](https://www.fao.org/faostat/en/) food security indicators, consumer prices, healthy diet costs and [RuLIS](https://www.fao.org/in-action/rural-livelihoods-dataset-rulis/en/). The data snapshot is fixed. This is an independent research project.
+""")
+    table(load("coverage"),"Coverage counts")
+    table(load("regression"),"OLS coefficients")
+st.divider()
+st.caption("FOOD SECURITY ATLAS    /    Independent analysis of FAO data    ·    pp = percentage points")
+
